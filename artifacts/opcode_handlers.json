@@ -1,0 +1,3292 @@
+{
+  "build": "qProtect 2.0.0-CB-7 windows-x86_64",
+  "handler_count": 132,
+  "confidence_summary": {
+    "high": 85,
+    "medium": 47,
+    "low": 0
+  },
+  "handlers": [
+    {
+      "vm_index": 0,
+      "scrambled_byte": 166,
+      "scrambled_byte_hex": "0xa6",
+      "handler_rva": 49680,
+      "handler_rva_hex": "0xc210",
+      "operand_slots_consumed": 0,
+      "calls_jni": [
+        "ExceptionOccurred",
+        "ExceptionClear",
+        "CallStaticIntMethodA"
+      ],
+      "calls_vm_helper": [
+        "ex"
+      ],
+      "tail_targets": [
+        "0xc210"
+      ],
+      "instr_count": 38,
+      "jvm_opcode_guess": "athrow / exception walk",
+      "confidence": "medium",
+      "evidence": "loads VM.ex jmethodID outside invoke shape"
+    },
+    {
+      "vm_index": 1,
+      "scrambled_byte": 75,
+      "scrambled_byte_hex": "0x4b",
+      "handler_rva": 55954,
+      "handler_rva_hex": "0xda92",
+      "operand_slots_consumed": 1,
+      "calls_jni": [
+        "CallStaticObjectMethodA"
+      ],
+      "calls_vm_helper": [],
+      "tail_targets": [
+        "0xf4c5"
+      ],
+      "instr_count": 11,
+      "jvm_opcode_guess": "bipush / sipush / iconst (inline int constant)",
+      "confidence": "high",
+      "evidence": "1 operand slot, CallStaticObjectMethodA (Integer.valueOf), pushes object"
+    },
+    {
+      "vm_index": 2,
+      "scrambled_byte": 225,
+      "scrambled_byte_hex": "0xe1",
+      "handler_rva": 55805,
+      "handler_rva_hex": "0xd9fd",
+      "operand_slots_consumed": 0,
+      "calls_jni": [],
+      "calls_vm_helper": [
+        "stack_pop_to_int"
+      ],
+      "tail_targets": [
+        "0xc1e6"
+      ],
+      "instr_count": 14,
+      "jvm_opcode_guess": "ineg / iinc / unary int op",
+      "confidence": "medium",
+      "evidence": "stack_pop_to_int + push int, no helpers, no static call"
+    },
+    {
+      "vm_index": 3,
+      "scrambled_byte": 17,
+      "scrambled_byte_hex": "0x11",
+      "handler_rva": 58131,
+      "handler_rva_hex": "0xe313",
+      "operand_slots_consumed": 13,
+      "calls_jni": [
+        "CallStaticIntMethodA",
+        "CallStaticFloatMethodA",
+        "DeleteLocalRef",
+        "CallStaticDoubleMethodA",
+        "CallStaticLongMethodA",
+        "NewLocalRef",
+        "ExceptionOccurred",
+        "ExceptionClear",
+        "CallObjectMethodA",
+        "vtable+0x680",
+        "CallStaticObjectMethodA",
+        "NewIntArray",
+        "IsSameObject",
+        "NewByteArray",
+        "NewFloatArray",
+        "NewDoubleArray",
+        "NewLongArray",
+        "NewCharArray",
+        "NewShortArray",
+        "NewObjectArray",
+        "Throw",
+        "FindClass"
+      ],
+      "calls_vm_helper": [
+        "stack_pop_to_object",
+        "toInt",
+        "toFloat",
+        "toDouble",
+        "toLong",
+        "ex"
+      ],
+      "tail_targets": [
+        "0xf4c5"
+      ],
+      "instr_count": 11,
+      "jvm_opcode_guess": "default/abort",
+      "confidence": "high",
+      "evidence": "handler entry is the dispatcher default exit at 0xe313"
+    },
+    {
+      "vm_index": 4,
+      "scrambled_byte": 255,
+      "scrambled_byte_hex": "0xff",
+      "handler_rva": 49517,
+      "handler_rva_hex": "0xc16d",
+      "operand_slots_consumed": 0,
+      "calls_jni": [
+        "ReleaseStringUTFChars"
+      ],
+      "calls_vm_helper": [],
+      "tail_targets": [],
+      "instr_count": 19,
+      "jvm_opcode_guess": "return (void)",
+      "confidence": "high",
+      "evidence": "calls ReleaseStringUTFChars and returns to JNI caller"
+    },
+    {
+      "vm_index": 5,
+      "scrambled_byte": 176,
+      "scrambled_byte_hex": "0xb0",
+      "handler_rva": 56101,
+      "handler_rva_hex": "0xdb25",
+      "operand_slots_consumed": 1,
+      "calls_jni": [],
+      "calls_vm_helper": [
+        "stack_push_from_slot"
+      ],
+      "tail_targets": [
+        "0xc210"
+      ],
+      "instr_count": 12,
+      "jvm_opcode_guess": "aload/dload/lload/iload/fload (local load)",
+      "confidence": "high",
+      "evidence": "calls stack_push_from_slot helper with 1 operand slot"
+    },
+    {
+      "vm_index": 6,
+      "scrambled_byte": 148,
+      "scrambled_byte_hex": "0x94",
+      "handler_rva": 56008,
+      "handler_rva_hex": "0xdac8",
+      "operand_slots_consumed": 1,
+      "calls_jni": [],
+      "calls_vm_helper": [],
+      "tail_targets": [
+        "0xc210"
+      ],
+      "instr_count": 21,
+      "jvm_opcode_guess": "astore/dstore/lstore/istore/fstore (local store)",
+      "confidence": "medium",
+      "evidence": "1 operand slot, no push, no JNI"
+    },
+    {
+      "vm_index": 7,
+      "scrambled_byte": 113,
+      "scrambled_byte_hex": "0x71",
+      "handler_rva": 54279,
+      "handler_rva_hex": "0xd407",
+      "operand_slots_consumed": 0,
+      "calls_jni": [],
+      "calls_vm_helper": [],
+      "tail_targets": [
+        "0xc210"
+      ],
+      "instr_count": 3,
+      "jvm_opcode_guess": "goto",
+      "confidence": "high",
+      "evidence": "reads operand into r14d, jmps loop top with no other work"
+    },
+    {
+      "vm_index": 8,
+      "scrambled_byte": 194,
+      "scrambled_byte_hex": "0xc2",
+      "handler_rva": 50290,
+      "handler_rva_hex": "0xc472",
+      "operand_slots_consumed": 0,
+      "calls_jni": [
+        "CallStaticIntMethodA",
+        "DeleteLocalRef"
+      ],
+      "calls_vm_helper": [
+        "toInt"
+      ],
+      "tail_targets": [],
+      "instr_count": 52,
+      "jvm_opcode_guess": "toInt-based op (iadd/isub/imul/idiv/iand/.../i2x)",
+      "confidence": "medium",
+      "evidence": "loads VM.toInt jmethodID then calls back to Java"
+    },
+    {
+      "vm_index": 9,
+      "scrambled_byte": 54,
+      "scrambled_byte_hex": "0x36",
+      "handler_rva": 50290,
+      "handler_rva_hex": "0xc472",
+      "operand_slots_consumed": 0,
+      "calls_jni": [
+        "CallStaticIntMethodA",
+        "DeleteLocalRef"
+      ],
+      "calls_vm_helper": [
+        "toInt"
+      ],
+      "tail_targets": [],
+      "instr_count": 52,
+      "jvm_opcode_guess": "toInt-based op (iadd/isub/imul/idiv/iand/.../i2x)",
+      "confidence": "medium",
+      "evidence": "loads VM.toInt jmethodID then calls back to Java"
+    },
+    {
+      "vm_index": 10,
+      "scrambled_byte": 88,
+      "scrambled_byte_hex": "0x58",
+      "handler_rva": 50290,
+      "handler_rva_hex": "0xc472",
+      "operand_slots_consumed": 0,
+      "calls_jni": [
+        "CallStaticIntMethodA",
+        "DeleteLocalRef"
+      ],
+      "calls_vm_helper": [
+        "toInt"
+      ],
+      "tail_targets": [],
+      "instr_count": 52,
+      "jvm_opcode_guess": "toInt-based op (iadd/isub/imul/idiv/iand/.../i2x)",
+      "confidence": "medium",
+      "evidence": "loads VM.toInt jmethodID then calls back to Java"
+    },
+    {
+      "vm_index": 11,
+      "scrambled_byte": 42,
+      "scrambled_byte_hex": "0x2a",
+      "handler_rva": 50290,
+      "handler_rva_hex": "0xc472",
+      "operand_slots_consumed": 0,
+      "calls_jni": [
+        "CallStaticIntMethodA",
+        "DeleteLocalRef"
+      ],
+      "calls_vm_helper": [
+        "toInt"
+      ],
+      "tail_targets": [],
+      "instr_count": 52,
+      "jvm_opcode_guess": "toInt-based op (iadd/isub/imul/idiv/iand/.../i2x)",
+      "confidence": "medium",
+      "evidence": "loads VM.toInt jmethodID then calls back to Java"
+    },
+    {
+      "vm_index": 12,
+      "scrambled_byte": 235,
+      "scrambled_byte_hex": "0xeb",
+      "handler_rva": 50290,
+      "handler_rva_hex": "0xc472",
+      "operand_slots_consumed": 0,
+      "calls_jni": [
+        "CallStaticIntMethodA",
+        "DeleteLocalRef"
+      ],
+      "calls_vm_helper": [
+        "toInt"
+      ],
+      "tail_targets": [],
+      "instr_count": 52,
+      "jvm_opcode_guess": "toInt-based op (iadd/isub/imul/idiv/iand/.../i2x)",
+      "confidence": "medium",
+      "evidence": "loads VM.toInt jmethodID then calls back to Java"
+    },
+    {
+      "vm_index": 13,
+      "scrambled_byte": 246,
+      "scrambled_byte_hex": "0xf6",
+      "handler_rva": 50290,
+      "handler_rva_hex": "0xc472",
+      "operand_slots_consumed": 0,
+      "calls_jni": [
+        "CallStaticIntMethodA",
+        "DeleteLocalRef"
+      ],
+      "calls_vm_helper": [
+        "toInt"
+      ],
+      "tail_targets": [],
+      "instr_count": 52,
+      "jvm_opcode_guess": "toInt-based op (iadd/isub/imul/idiv/iand/.../i2x)",
+      "confidence": "medium",
+      "evidence": "loads VM.toInt jmethodID then calls back to Java"
+    },
+    {
+      "vm_index": 14,
+      "scrambled_byte": 60,
+      "scrambled_byte_hex": "0x3c",
+      "handler_rva": 64401,
+      "handler_rva_hex": "0xfb91",
+      "operand_slots_consumed": 4161,
+      "calls_jni": [
+        "ReleaseStringUTFChars",
+        "ThrowNew",
+        "FindClass",
+        "GetStaticFieldID",
+        "GetStaticObjectField",
+        "NewGlobalRef",
+        "IsSameObject",
+        "CallStaticDoubleMethodA",
+        "DeleteLocalRef",
+        "CallStaticFloatMethodA",
+        "CallStaticLongMethodA",
+        "CallStaticObjectMethodA",
+        "NewLocalRef",
+        "CallStaticIntMethodA"
+      ],
+      "calls_vm_helper": [
+        "stack_pop_to_object",
+        "toDouble",
+        "toFloat",
+        "toLong",
+        "toInt"
+      ],
+      "tail_targets": [],
+      "instr_count": 26,
+      "jvm_opcode_guess": "toInt-based op (iadd/isub/imul/idiv/iand/.../i2x)",
+      "confidence": "medium",
+      "evidence": "loads VM.toInt jmethodID then calls back to Java"
+    },
+    {
+      "vm_index": 15,
+      "scrambled_byte": 76,
+      "scrambled_byte_hex": "0x4c",
+      "handler_rva": 52501,
+      "handler_rva_hex": "0xcd15",
+      "operand_slots_consumed": 0,
+      "calls_jni": [
+        "GetObjectArrayElement",
+        "IsInstanceOf",
+        "SetObjectArrayElement",
+        "CallObjectMethodA",
+        "CallIntMethodA",
+        "NewObjectArray",
+        "CallStaticObjectMethodA",
+        "ExceptionOccurred",
+        "ExceptionClear",
+        "CallStaticIntMethodA"
+      ],
+      "calls_vm_helper": [
+        "res",
+        "stack_pop_to_object",
+        "conv",
+        "ex"
+      ],
+      "tail_targets": [
+        "0xc210"
+      ],
+      "instr_count": 119,
+      "jvm_opcode_guess": "invoke (virtual/special/static/interface family)",
+      "confidence": "medium",
+      "evidence": "res + CallObjectMethodA + ex pattern"
+    },
+    {
+      "vm_index": 16,
+      "scrambled_byte": 83,
+      "scrambled_byte_hex": "0x53",
+      "handler_rva": 50897,
+      "handler_rva_hex": "0xc6d1",
+      "operand_slots_consumed": 1,
+      "calls_jni": [
+        "GetObjectArrayElement",
+        "IsInstanceOf",
+        "SetObjectArrayElement",
+        "CallObjectMethodA",
+        "CallIntMethodA",
+        "NewObjectArray",
+        "CallStaticObjectMethodA",
+        "ExceptionOccurred",
+        "FindClass",
+        "GetStaticFieldID",
+        "GetStaticObjectField",
+        "NewGlobalRef",
+        "IsSameObject"
+      ],
+      "calls_vm_helper": [
+        "res",
+        "stack_pop_to_object",
+        "conv"
+      ],
+      "tail_targets": [
+        "0xc210"
+      ],
+      "instr_count": 146,
+      "jvm_opcode_guess": "ldc / getstatic / getfield (lazy resolution)",
+      "confidence": "high",
+      "evidence": "GetObjectArrayElement + IsInstanceOf + res + SetObjectArrayElement"
+    },
+    {
+      "vm_index": 17,
+      "scrambled_byte": 66,
+      "scrambled_byte_hex": "0x42",
+      "handler_rva": 50897,
+      "handler_rva_hex": "0xc6d1",
+      "operand_slots_consumed": 1,
+      "calls_jni": [
+        "GetObjectArrayElement",
+        "IsInstanceOf",
+        "SetObjectArrayElement",
+        "CallObjectMethodA",
+        "CallIntMethodA",
+        "NewObjectArray",
+        "CallStaticObjectMethodA",
+        "ExceptionOccurred",
+        "FindClass",
+        "GetStaticFieldID",
+        "GetStaticObjectField",
+        "NewGlobalRef",
+        "IsSameObject"
+      ],
+      "calls_vm_helper": [
+        "res",
+        "stack_pop_to_object",
+        "conv"
+      ],
+      "tail_targets": [
+        "0xc210"
+      ],
+      "instr_count": 146,
+      "jvm_opcode_guess": "ldc / getstatic / getfield (lazy resolution)",
+      "confidence": "high",
+      "evidence": "GetObjectArrayElement + IsInstanceOf + res + SetObjectArrayElement"
+    },
+    {
+      "vm_index": 18,
+      "scrambled_byte": 215,
+      "scrambled_byte_hex": "0xd7",
+      "handler_rva": 50897,
+      "handler_rva_hex": "0xc6d1",
+      "operand_slots_consumed": 1,
+      "calls_jni": [
+        "GetObjectArrayElement",
+        "IsInstanceOf",
+        "SetObjectArrayElement",
+        "CallObjectMethodA",
+        "CallIntMethodA",
+        "NewObjectArray",
+        "CallStaticObjectMethodA",
+        "ExceptionOccurred",
+        "FindClass",
+        "GetStaticFieldID",
+        "GetStaticObjectField",
+        "NewGlobalRef",
+        "IsSameObject"
+      ],
+      "calls_vm_helper": [
+        "res",
+        "stack_pop_to_object",
+        "conv"
+      ],
+      "tail_targets": [
+        "0xc210"
+      ],
+      "instr_count": 146,
+      "jvm_opcode_guess": "ldc / getstatic / getfield (lazy resolution)",
+      "confidence": "high",
+      "evidence": "GetObjectArrayElement + IsInstanceOf + res + SetObjectArrayElement"
+    },
+    {
+      "vm_index": 19,
+      "scrambled_byte": 151,
+      "scrambled_byte_hex": "0x97",
+      "handler_rva": 50897,
+      "handler_rva_hex": "0xc6d1",
+      "operand_slots_consumed": 1,
+      "calls_jni": [
+        "GetObjectArrayElement",
+        "IsInstanceOf",
+        "SetObjectArrayElement",
+        "CallObjectMethodA",
+        "CallIntMethodA",
+        "NewObjectArray",
+        "CallStaticObjectMethodA",
+        "ExceptionOccurred",
+        "FindClass",
+        "GetStaticFieldID",
+        "GetStaticObjectField",
+        "NewGlobalRef",
+        "IsSameObject"
+      ],
+      "calls_vm_helper": [
+        "res",
+        "stack_pop_to_object",
+        "conv"
+      ],
+      "tail_targets": [
+        "0xc210"
+      ],
+      "instr_count": 146,
+      "jvm_opcode_guess": "ldc / getstatic / getfield (lazy resolution)",
+      "confidence": "high",
+      "evidence": "GetObjectArrayElement + IsInstanceOf + res + SetObjectArrayElement"
+    },
+    {
+      "vm_index": 20,
+      "scrambled_byte": 36,
+      "scrambled_byte_hex": "0x24",
+      "handler_rva": 56777,
+      "handler_rva_hex": "0xddc9",
+      "operand_slots_consumed": 1,
+      "calls_jni": [
+        "GetObjectArrayElement"
+      ],
+      "calls_vm_helper": [],
+      "tail_targets": [
+        "0xf4c5"
+      ],
+      "instr_count": 8,
+      "jvm_opcode_guess": "ldc / ldc_w / ldc2_w (const pool load, fast path)",
+      "confidence": "high",
+      "evidence": "GetObjectArrayElement on constants[op] then push obj"
+    },
+    {
+      "vm_index": 21,
+      "scrambled_byte": 128,
+      "scrambled_byte_hex": "0x80",
+      "handler_rva": 55606,
+      "handler_rva_hex": "0xd936",
+      "operand_slots_consumed": 0,
+      "calls_jni": [
+        "DeleteLocalRef"
+      ],
+      "calls_vm_helper": [],
+      "tail_targets": [
+        "0xc210"
+      ],
+      "instr_count": 17,
+      "jvm_opcode_guess": "pop / pop2",
+      "confidence": "high",
+      "evidence": "DeleteLocalRef on stack top, no push, no pc advance"
+    },
+    {
+      "vm_index": 22,
+      "scrambled_byte": 153,
+      "scrambled_byte_hex": "0x99",
+      "handler_rva": 52379,
+      "handler_rva_hex": "0xcc9b",
+      "operand_slots_consumed": 0,
+      "calls_jni": [
+        "NewLocalRef"
+      ],
+      "calls_vm_helper": [],
+      "tail_targets": [
+        "0xc210"
+      ],
+      "instr_count": 35,
+      "jvm_opcode_guess": "dup",
+      "confidence": "high",
+      "evidence": "no pc advance, NewLocalRef on top of stack"
+    },
+    {
+      "vm_index": 23,
+      "scrambled_byte": 170,
+      "scrambled_byte_hex": "0xaa",
+      "handler_rva": 55679,
+      "handler_rva_hex": "0xd97f",
+      "operand_slots_consumed": 1,
+      "calls_jni": [
+        "GetObjectArrayElement",
+        "IsInstanceOf",
+        "SetObjectArrayElement",
+        "AllocObject"
+      ],
+      "calls_vm_helper": [
+        "res"
+      ],
+      "tail_targets": [
+        "0xf4c5"
+      ],
+      "instr_count": 33,
+      "jvm_opcode_guess": "new",
+      "confidence": "high",
+      "evidence": "res then AllocObject with 1 operand slot (class index)"
+    },
+    {
+      "vm_index": 24,
+      "scrambled_byte": 119,
+      "scrambled_byte_hex": "0x77",
+      "handler_rva": 56153,
+      "handler_rva_hex": "0xdb59",
+      "operand_slots_consumed": 1,
+      "calls_jni": [
+        "GetObjectArrayElement",
+        "IsInstanceOf",
+        "SetObjectArrayElement"
+      ],
+      "calls_vm_helper": [
+        "res",
+        "stack_set_slot"
+      ],
+      "tail_targets": [
+        "0xc210"
+      ],
+      "instr_count": 33,
+      "jvm_opcode_guess": "ldc / getstatic / getfield (lazy resolution)",
+      "confidence": "high",
+      "evidence": "GetObjectArrayElement + IsInstanceOf + res + SetObjectArrayElement"
+    },
+    {
+      "vm_index": 25,
+      "scrambled_byte": 250,
+      "scrambled_byte_hex": "0xfa",
+      "handler_rva": 56287,
+      "handler_rva_hex": "0xdbdf",
+      "operand_slots_consumed": 0,
+      "calls_jni": [
+        "GetArrayLength"
+      ],
+      "calls_vm_helper": [
+        "stack_pop_to_object"
+      ],
+      "tail_targets": [
+        "0xc1e6"
+      ],
+      "instr_count": 9,
+      "jvm_opcode_guess": "arraylength",
+      "confidence": "high",
+      "evidence": "stack_pop_to_object + GetArrayLength + push int"
+    },
+    {
+      "vm_index": 26,
+      "scrambled_byte": 46,
+      "scrambled_byte_hex": "0x2e",
+      "handler_rva": 49924,
+      "handler_rva_hex": "0xc304",
+      "operand_slots_consumed": 0,
+      "calls_jni": [
+        "CallStaticIntMethodA",
+        "DeleteLocalRef",
+        "GetObjectClass",
+        "IsSameObject",
+        "vtable+0x658"
+      ],
+      "calls_vm_helper": [
+        "stack_pop_to_object",
+        "toInt"
+      ],
+      "tail_targets": [
+        "0xc210"
+      ],
+      "instr_count": 59,
+      "jvm_opcode_guess": "if_acmp* / unary if branch family",
+      "confidence": "high",
+      "evidence": "stack_pop_to_object + IsSameObject + secondary dispatch"
+    },
+    {
+      "vm_index": 27,
+      "scrambled_byte": 143,
+      "scrambled_byte_hex": "0x8f",
+      "handler_rva": 57203,
+      "handler_rva_hex": "0xdf73",
+      "operand_slots_consumed": 0,
+      "calls_jni": [
+        "GetObjectArrayElement",
+        "IsInstanceOf",
+        "SetObjectArrayElement",
+        "CallObjectMethodA",
+        "CallIntMethodA",
+        "NewObjectArray",
+        "CallStaticObjectMethodA",
+        "ExceptionOccurred",
+        "ExceptionClear",
+        "CallStaticIntMethodA",
+        "Throw"
+      ],
+      "calls_vm_helper": [
+        "res",
+        "stack_pop_to_object",
+        "conv",
+        "ex"
+      ],
+      "tail_targets": [
+        "0xc16d"
+      ],
+      "instr_count": 125,
+      "jvm_opcode_guess": "invoke (virtual/special/static/interface family)",
+      "confidence": "medium",
+      "evidence": "res + CallObjectMethodA + ex pattern"
+    },
+    {
+      "vm_index": 28,
+      "scrambled_byte": 156,
+      "scrambled_byte_hex": "0x9c",
+      "handler_rva": 57627,
+      "handler_rva_hex": "0xe11b",
+      "operand_slots_consumed": 1,
+      "calls_jni": [
+        "GetObjectArrayElement",
+        "IsInstanceOf",
+        "SetObjectArrayElement",
+        "NewObjectArray"
+      ],
+      "calls_vm_helper": [
+        "res",
+        "stack_pop_to_int"
+      ],
+      "tail_targets": [
+        "0xf4c5"
+      ],
+      "instr_count": 39,
+      "jvm_opcode_guess": "ldc / getstatic / getfield (lazy resolution)",
+      "confidence": "high",
+      "evidence": "GetObjectArrayElement + IsInstanceOf + res + SetObjectArrayElement"
+    },
+    {
+      "vm_index": 29,
+      "scrambled_byte": 135,
+      "scrambled_byte_hex": "0x87",
+      "handler_rva": 50039,
+      "handler_rva_hex": "0xc377",
+      "operand_slots_consumed": 0,
+      "calls_jni": [
+        "CallStaticIntMethodA",
+        "GetObjectClass",
+        "IsSameObject",
+        "vtable+0x698"
+      ],
+      "calls_vm_helper": [
+        "stack_pop_to_object",
+        "toInt"
+      ],
+      "tail_targets": [
+        "0xc210"
+      ],
+      "instr_count": 61,
+      "jvm_opcode_guess": "if_acmp* / unary if branch family",
+      "confidence": "high",
+      "evidence": "stack_pop_to_object + IsSameObject + secondary dispatch"
+    },
+    {
+      "vm_index": 30,
+      "scrambled_byte": 73,
+      "scrambled_byte_hex": "0x49",
+      "handler_rva": 50039,
+      "handler_rva_hex": "0xc377",
+      "operand_slots_consumed": 0,
+      "calls_jni": [
+        "CallStaticIntMethodA",
+        "GetObjectClass",
+        "IsSameObject",
+        "vtable+0x698"
+      ],
+      "calls_vm_helper": [
+        "stack_pop_to_object",
+        "toInt"
+      ],
+      "tail_targets": [
+        "0xc210"
+      ],
+      "instr_count": 61,
+      "jvm_opcode_guess": "if_acmp* / unary if branch family",
+      "confidence": "high",
+      "evidence": "stack_pop_to_object + IsSameObject + secondary dispatch"
+    },
+    {
+      "vm_index": 31,
+      "scrambled_byte": 13,
+      "scrambled_byte_hex": "0x0d",
+      "handler_rva": 50039,
+      "handler_rva_hex": "0xc377",
+      "operand_slots_consumed": 0,
+      "calls_jni": [
+        "CallStaticIntMethodA",
+        "GetObjectClass",
+        "IsSameObject",
+        "vtable+0x698"
+      ],
+      "calls_vm_helper": [
+        "stack_pop_to_object",
+        "toInt"
+      ],
+      "tail_targets": [
+        "0xc210"
+      ],
+      "instr_count": 61,
+      "jvm_opcode_guess": "if_acmp* / unary if branch family",
+      "confidence": "high",
+      "evidence": "stack_pop_to_object + IsSameObject + secondary dispatch"
+    },
+    {
+      "vm_index": 32,
+      "scrambled_byte": 53,
+      "scrambled_byte_hex": "0x35",
+      "handler_rva": 54924,
+      "handler_rva_hex": "0xd68c",
+      "operand_slots_consumed": 0,
+      "calls_jni": [
+        "CallStaticIntMethodA",
+        "Throw"
+      ],
+      "calls_vm_helper": [
+        "stack_pop_to_object",
+        "ex"
+      ],
+      "tail_targets": [
+        "0xc16d"
+      ],
+      "instr_count": 25,
+      "jvm_opcode_guess": "athrow",
+      "confidence": "high",
+      "evidence": "stack_pop_to_object + JNI Throw + VM.ex epilogue"
+    },
+    {
+      "vm_index": 33,
+      "scrambled_byte": 134,
+      "scrambled_byte_hex": "0x86",
+      "handler_rva": 52501,
+      "handler_rva_hex": "0xcd15",
+      "operand_slots_consumed": 0,
+      "calls_jni": [
+        "GetObjectArrayElement",
+        "IsInstanceOf",
+        "SetObjectArrayElement",
+        "CallObjectMethodA",
+        "CallIntMethodA",
+        "NewObjectArray",
+        "CallStaticObjectMethodA",
+        "ExceptionOccurred",
+        "ExceptionClear",
+        "CallStaticIntMethodA"
+      ],
+      "calls_vm_helper": [
+        "res",
+        "stack_pop_to_object",
+        "conv",
+        "ex"
+      ],
+      "tail_targets": [
+        "0xc210"
+      ],
+      "instr_count": 119,
+      "jvm_opcode_guess": "invoke (virtual/special/static/interface family)",
+      "confidence": "medium",
+      "evidence": "res + CallObjectMethodA + ex pattern"
+    },
+    {
+      "vm_index": 34,
+      "scrambled_byte": 186,
+      "scrambled_byte_hex": "0xba",
+      "handler_rva": 55894,
+      "handler_rva_hex": "0xda56",
+      "operand_slots_consumed": 0,
+      "calls_jni": [],
+      "calls_vm_helper": [
+        "stack_pop_to_int"
+      ],
+      "tail_targets": [
+        "0xc1e6"
+      ],
+      "instr_count": 14,
+      "jvm_opcode_guess": "ineg / iinc / unary int op",
+      "confidence": "medium",
+      "evidence": "stack_pop_to_int + push int, no helpers, no static call"
+    },
+    {
+      "vm_index": 35,
+      "scrambled_byte": 175,
+      "scrambled_byte_hex": "0xaf",
+      "handler_rva": 55108,
+      "handler_rva_hex": "0xd744",
+      "operand_slots_consumed": 0,
+      "calls_jni": [],
+      "calls_vm_helper": [
+        "stack_pop_to_int"
+      ],
+      "tail_targets": [
+        "0xc1e6"
+      ],
+      "instr_count": 14,
+      "jvm_opcode_guess": "ineg / iinc / unary int op",
+      "confidence": "medium",
+      "evidence": "stack_pop_to_int + push int, no helpers, no static call"
+    },
+    {
+      "vm_index": 36,
+      "scrambled_byte": 121,
+      "scrambled_byte_hex": "0x79",
+      "handler_rva": 55334,
+      "handler_rva_hex": "0xd826",
+      "operand_slots_consumed": 0,
+      "calls_jni": [],
+      "calls_vm_helper": [
+        "stack_pop_to_int"
+      ],
+      "tail_targets": [
+        "0xc210"
+      ],
+      "instr_count": 23,
+      "jvm_opcode_guess": "ineg / iinc / unary int op",
+      "confidence": "medium",
+      "evidence": "stack_pop_to_int + push int, no helpers, no static call"
+    },
+    {
+      "vm_index": 37,
+      "scrambled_byte": 74,
+      "scrambled_byte_hex": "0x4a",
+      "handler_rva": 56602,
+      "handler_rva_hex": "0xdd1a",
+      "operand_slots_consumed": 0,
+      "calls_jni": [],
+      "calls_vm_helper": [
+        "stack_pop_to_int"
+      ],
+      "tail_targets": [
+        "0xc210"
+      ],
+      "instr_count": 23,
+      "jvm_opcode_guess": "ineg / iinc / unary int op",
+      "confidence": "medium",
+      "evidence": "stack_pop_to_int + push int, no helpers, no static call"
+    },
+    {
+      "vm_index": 38,
+      "scrambled_byte": 195,
+      "scrambled_byte_hex": "0xc3",
+      "handler_rva": 55865,
+      "handler_rva_hex": "0xda39",
+      "operand_slots_consumed": 0,
+      "calls_jni": [],
+      "calls_vm_helper": [
+        "stack_pop_to_int"
+      ],
+      "tail_targets": [
+        "0xc1e6"
+      ],
+      "instr_count": 6,
+      "jvm_opcode_guess": "ineg / iinc / unary int op",
+      "confidence": "medium",
+      "evidence": "stack_pop_to_int + push int, no helpers, no static call"
+    },
+    {
+      "vm_index": 39,
+      "scrambled_byte": 190,
+      "scrambled_byte_hex": "0xbe",
+      "handler_rva": 49583,
+      "handler_rva_hex": "0xc1af",
+      "operand_slots_consumed": 0,
+      "calls_jni": [],
+      "calls_vm_helper": [
+        "stack_pop_to_int"
+      ],
+      "tail_targets": [
+        "0xc1e6"
+      ],
+      "instr_count": 20,
+      "jvm_opcode_guess": "ineg / iinc / unary int op",
+      "confidence": "medium",
+      "evidence": "stack_pop_to_int + push int, no helpers, no static call"
+    },
+    {
+      "vm_index": 40,
+      "scrambled_byte": 252,
+      "scrambled_byte_hex": "0xfc",
+      "handler_rva": 55546,
+      "handler_rva_hex": "0xd8fa",
+      "operand_slots_consumed": 0,
+      "calls_jni": [],
+      "calls_vm_helper": [
+        "stack_pop_to_int"
+      ],
+      "tail_targets": [
+        "0xc1e6"
+      ],
+      "instr_count": 14,
+      "jvm_opcode_guess": "ineg / iinc / unary int op",
+      "confidence": "medium",
+      "evidence": "stack_pop_to_int + push int, no helpers, no static call"
+    },
+    {
+      "vm_index": 41,
+      "scrambled_byte": 55,
+      "scrambled_byte_hex": "0x37",
+      "handler_rva": 56330,
+      "handler_rva_hex": "0xdc0a",
+      "operand_slots_consumed": 0,
+      "calls_jni": [],
+      "calls_vm_helper": [
+        "stack_pop_to_int"
+      ],
+      "tail_targets": [
+        "0xc1e6"
+      ],
+      "instr_count": 14,
+      "jvm_opcode_guess": "ineg / iinc / unary int op",
+      "confidence": "medium",
+      "evidence": "stack_pop_to_int + push int, no helpers, no static call"
+    },
+    {
+      "vm_index": 42,
+      "scrambled_byte": 238,
+      "scrambled_byte_hex": "0xee",
+      "handler_rva": 56390,
+      "handler_rva_hex": "0xdc46",
+      "operand_slots_consumed": 0,
+      "calls_jni": [],
+      "calls_vm_helper": [
+        "stack_pop_to_int"
+      ],
+      "tail_targets": [
+        "0xc1e6"
+      ],
+      "instr_count": 15,
+      "jvm_opcode_guess": "ineg / iinc / unary int op",
+      "confidence": "medium",
+      "evidence": "stack_pop_to_int + push int, no helpers, no static call"
+    },
+    {
+      "vm_index": 43,
+      "scrambled_byte": 184,
+      "scrambled_byte_hex": "0xb8",
+      "handler_rva": 57781,
+      "handler_rva_hex": "0xe1b5",
+      "operand_slots_consumed": 0,
+      "calls_jni": [],
+      "calls_vm_helper": [
+        "stack_pop_to_int"
+      ],
+      "tail_targets": [
+        "0xc1e6"
+      ],
+      "instr_count": 15,
+      "jvm_opcode_guess": "ineg / iinc / unary int op",
+      "confidence": "medium",
+      "evidence": "stack_pop_to_int + push int, no helpers, no static call"
+    },
+    {
+      "vm_index": 44,
+      "scrambled_byte": 100,
+      "scrambled_byte_hex": "0x64",
+      "handler_rva": 54862,
+      "handler_rva_hex": "0xd64e",
+      "operand_slots_consumed": 0,
+      "calls_jni": [],
+      "calls_vm_helper": [
+        "stack_pop_to_int"
+      ],
+      "tail_targets": [
+        "0xc1e6"
+      ],
+      "instr_count": 15,
+      "jvm_opcode_guess": "ineg / iinc / unary int op",
+      "confidence": "medium",
+      "evidence": "stack_pop_to_int + push int, no helpers, no static call"
+    },
+    {
+      "vm_index": 45,
+      "scrambled_byte": 162,
+      "scrambled_byte_hex": "0xa2",
+      "handler_rva": 56452,
+      "handler_rva_hex": "0xdc84",
+      "operand_slots_consumed": 2,
+      "calls_jni": [
+        "CallStaticIntMethodA",
+        "DeleteLocalRef"
+      ],
+      "calls_vm_helper": [
+        "toInt"
+      ],
+      "tail_targets": [
+        "0xc210"
+      ],
+      "instr_count": 33,
+      "jvm_opcode_guess": "toInt-based op (iadd/isub/imul/idiv/iand/.../i2x)",
+      "confidence": "medium",
+      "evidence": "loads VM.toInt jmethodID then calls back to Java"
+    },
+    {
+      "vm_index": 46,
+      "scrambled_byte": 127,
+      "scrambled_byte_hex": "0x7f",
+      "handler_rva": 54786,
+      "handler_rva_hex": "0xd602",
+      "operand_slots_consumed": 0,
+      "calls_jni": [
+        "NewBooleanArray"
+      ],
+      "calls_vm_helper": [
+        "stack_pop_to_int"
+      ],
+      "tail_targets": [],
+      "instr_count": 15,
+      "jvm_opcode_guess": "newarray (primitive type)",
+      "confidence": "high",
+      "evidence": "stack_pop_to_int + New<Type>Array JNI, type byte read at r14d"
+    },
+    {
+      "vm_index": 47,
+      "scrambled_byte": 52,
+      "scrambled_byte_hex": "0x34",
+      "handler_rva": 49924,
+      "handler_rva_hex": "0xc304",
+      "operand_slots_consumed": 0,
+      "calls_jni": [
+        "CallStaticIntMethodA",
+        "DeleteLocalRef",
+        "GetObjectClass",
+        "IsSameObject",
+        "vtable+0x658"
+      ],
+      "calls_vm_helper": [
+        "stack_pop_to_object",
+        "toInt"
+      ],
+      "tail_targets": [
+        "0xc210"
+      ],
+      "instr_count": 59,
+      "jvm_opcode_guess": "if_acmp* / unary if branch family",
+      "confidence": "high",
+      "evidence": "stack_pop_to_object + IsSameObject + secondary dispatch"
+    },
+    {
+      "vm_index": 48,
+      "scrambled_byte": 146,
+      "scrambled_byte_hex": "0x92",
+      "handler_rva": 49924,
+      "handler_rva_hex": "0xc304",
+      "operand_slots_consumed": 0,
+      "calls_jni": [
+        "CallStaticIntMethodA",
+        "DeleteLocalRef",
+        "GetObjectClass",
+        "IsSameObject",
+        "vtable+0x658"
+      ],
+      "calls_vm_helper": [
+        "stack_pop_to_object",
+        "toInt"
+      ],
+      "tail_targets": [
+        "0xc210"
+      ],
+      "instr_count": 59,
+      "jvm_opcode_guess": "if_acmp* / unary if branch family",
+      "confidence": "high",
+      "evidence": "stack_pop_to_object + IsSameObject + secondary dispatch"
+    },
+    {
+      "vm_index": 49,
+      "scrambled_byte": 94,
+      "scrambled_byte_hex": "0x5e",
+      "handler_rva": 49924,
+      "handler_rva_hex": "0xc304",
+      "operand_slots_consumed": 0,
+      "calls_jni": [
+        "CallStaticIntMethodA",
+        "DeleteLocalRef",
+        "GetObjectClass",
+        "IsSameObject",
+        "vtable+0x658"
+      ],
+      "calls_vm_helper": [
+        "stack_pop_to_object",
+        "toInt"
+      ],
+      "tail_targets": [
+        "0xc210"
+      ],
+      "instr_count": 59,
+      "jvm_opcode_guess": "if_acmp* / unary if branch family",
+      "confidence": "high",
+      "evidence": "stack_pop_to_object + IsSameObject + secondary dispatch"
+    },
+    {
+      "vm_index": 50,
+      "scrambled_byte": 81,
+      "scrambled_byte_hex": "0x51",
+      "handler_rva": 49924,
+      "handler_rva_hex": "0xc304",
+      "operand_slots_consumed": 0,
+      "calls_jni": [
+        "CallStaticIntMethodA",
+        "DeleteLocalRef",
+        "GetObjectClass",
+        "IsSameObject",
+        "vtable+0x658"
+      ],
+      "calls_vm_helper": [
+        "stack_pop_to_object",
+        "toInt"
+      ],
+      "tail_targets": [
+        "0xc210"
+      ],
+      "instr_count": 59,
+      "jvm_opcode_guess": "if_acmp* / unary if branch family",
+      "confidence": "high",
+      "evidence": "stack_pop_to_object + IsSameObject + secondary dispatch"
+    },
+    {
+      "vm_index": 51,
+      "scrambled_byte": 253,
+      "scrambled_byte_hex": "0xfd",
+      "handler_rva": 50039,
+      "handler_rva_hex": "0xc377",
+      "operand_slots_consumed": 0,
+      "calls_jni": [
+        "CallStaticIntMethodA",
+        "GetObjectClass",
+        "IsSameObject",
+        "vtable+0x698"
+      ],
+      "calls_vm_helper": [
+        "stack_pop_to_object",
+        "toInt"
+      ],
+      "tail_targets": [
+        "0xc210"
+      ],
+      "instr_count": 61,
+      "jvm_opcode_guess": "if_acmp* / unary if branch family",
+      "confidence": "high",
+      "evidence": "stack_pop_to_object + IsSameObject + secondary dispatch"
+    },
+    {
+      "vm_index": 52,
+      "scrambled_byte": 207,
+      "scrambled_byte_hex": "0xcf",
+      "handler_rva": 50039,
+      "handler_rva_hex": "0xc377",
+      "operand_slots_consumed": 0,
+      "calls_jni": [
+        "CallStaticIntMethodA",
+        "GetObjectClass",
+        "IsSameObject",
+        "vtable+0x698"
+      ],
+      "calls_vm_helper": [
+        "stack_pop_to_object",
+        "toInt"
+      ],
+      "tail_targets": [
+        "0xc210"
+      ],
+      "instr_count": 61,
+      "jvm_opcode_guess": "if_acmp* / unary if branch family",
+      "confidence": "high",
+      "evidence": "stack_pop_to_object + IsSameObject + secondary dispatch"
+    },
+    {
+      "vm_index": 53,
+      "scrambled_byte": 41,
+      "scrambled_byte_hex": "0x29",
+      "handler_rva": 50526,
+      "handler_rva_hex": "0xc55e",
+      "operand_slots_consumed": 0,
+      "calls_jni": [
+        "CallStaticLongMethodA",
+        "DeleteLocalRef"
+      ],
+      "calls_vm_helper": [
+        "toLong"
+      ],
+      "tail_targets": [],
+      "instr_count": 62,
+      "jvm_opcode_guess": "toLong-based op (ladd/lsub/lmul/.../l2x)",
+      "confidence": "medium",
+      "evidence": "loads VM.toLong jmethodID"
+    },
+    {
+      "vm_index": 54,
+      "scrambled_byte": 59,
+      "scrambled_byte_hex": "0x3b",
+      "handler_rva": 50526,
+      "handler_rva_hex": "0xc55e",
+      "operand_slots_consumed": 0,
+      "calls_jni": [
+        "CallStaticLongMethodA",
+        "DeleteLocalRef"
+      ],
+      "calls_vm_helper": [
+        "toLong"
+      ],
+      "tail_targets": [],
+      "instr_count": 62,
+      "jvm_opcode_guess": "toLong-based op (ladd/lsub/lmul/.../l2x)",
+      "confidence": "medium",
+      "evidence": "loads VM.toLong jmethodID"
+    },
+    {
+      "vm_index": 55,
+      "scrambled_byte": 80,
+      "scrambled_byte_hex": "0x50",
+      "handler_rva": 50526,
+      "handler_rva_hex": "0xc55e",
+      "operand_slots_consumed": 0,
+      "calls_jni": [
+        "CallStaticLongMethodA",
+        "DeleteLocalRef"
+      ],
+      "calls_vm_helper": [
+        "toLong"
+      ],
+      "tail_targets": [],
+      "instr_count": 62,
+      "jvm_opcode_guess": "toLong-based op (ladd/lsub/lmul/.../l2x)",
+      "confidence": "medium",
+      "evidence": "loads VM.toLong jmethodID"
+    },
+    {
+      "vm_index": 56,
+      "scrambled_byte": 202,
+      "scrambled_byte_hex": "0xca",
+      "handler_rva": 50526,
+      "handler_rva_hex": "0xc55e",
+      "operand_slots_consumed": 0,
+      "calls_jni": [
+        "CallStaticLongMethodA",
+        "DeleteLocalRef"
+      ],
+      "calls_vm_helper": [
+        "toLong"
+      ],
+      "tail_targets": [],
+      "instr_count": 62,
+      "jvm_opcode_guess": "toLong-based op (ladd/lsub/lmul/.../l2x)",
+      "confidence": "medium",
+      "evidence": "loads VM.toLong jmethodID"
+    },
+    {
+      "vm_index": 57,
+      "scrambled_byte": 15,
+      "scrambled_byte_hex": "0x0f",
+      "handler_rva": 50526,
+      "handler_rva_hex": "0xc55e",
+      "operand_slots_consumed": 0,
+      "calls_jni": [
+        "CallStaticLongMethodA",
+        "DeleteLocalRef"
+      ],
+      "calls_vm_helper": [
+        "toLong"
+      ],
+      "tail_targets": [],
+      "instr_count": 62,
+      "jvm_opcode_guess": "toLong-based op (ladd/lsub/lmul/.../l2x)",
+      "confidence": "medium",
+      "evidence": "loads VM.toLong jmethodID"
+    },
+    {
+      "vm_index": 58,
+      "scrambled_byte": 208,
+      "scrambled_byte_hex": "0xd0",
+      "handler_rva": 55438,
+      "handler_rva_hex": "0xd88e",
+      "operand_slots_consumed": 0,
+      "calls_jni": [],
+      "calls_vm_helper": [
+        "stack_pop_to_long"
+      ],
+      "tail_targets": [
+        "0xc210"
+      ],
+      "instr_count": 12,
+      "jvm_opcode_guess": "lneg / unary long op",
+      "confidence": "medium",
+      "evidence": "stack_pop_to_long, loop back"
+    },
+    {
+      "vm_index": 59,
+      "scrambled_byte": 218,
+      "scrambled_byte_hex": "0xda",
+      "handler_rva": 51418,
+      "handler_rva_hex": "0xc8da",
+      "operand_slots_consumed": 0,
+      "calls_jni": [
+        "CallStaticLongMethodA",
+        "DeleteLocalRef",
+        "GetObjectClass",
+        "IsSameObject",
+        "CallStaticIntMethodA",
+        "CallStaticFloatMethodA",
+        "CallStaticDoubleMethodA"
+      ],
+      "calls_vm_helper": [
+        "toLong",
+        "toInt",
+        "toFloat",
+        "toDouble"
+      ],
+      "tail_targets": [
+        "0xc210"
+      ],
+      "instr_count": 65,
+      "jvm_opcode_guess": "toInt-based op (iadd/isub/imul/idiv/iand/.../i2x)",
+      "confidence": "medium",
+      "evidence": "loads VM.toInt jmethodID then calls back to Java"
+    },
+    {
+      "vm_index": 60,
+      "scrambled_byte": 21,
+      "scrambled_byte_hex": "0x15",
+      "handler_rva": 51418,
+      "handler_rva_hex": "0xc8da",
+      "operand_slots_consumed": 0,
+      "calls_jni": [
+        "CallStaticLongMethodA",
+        "DeleteLocalRef",
+        "GetObjectClass",
+        "IsSameObject",
+        "CallStaticIntMethodA",
+        "CallStaticFloatMethodA",
+        "CallStaticDoubleMethodA"
+      ],
+      "calls_vm_helper": [
+        "toLong",
+        "toInt",
+        "toFloat",
+        "toDouble"
+      ],
+      "tail_targets": [
+        "0xc210"
+      ],
+      "instr_count": 65,
+      "jvm_opcode_guess": "toInt-based op (iadd/isub/imul/idiv/iand/.../i2x)",
+      "confidence": "medium",
+      "evidence": "loads VM.toInt jmethodID then calls back to Java"
+    },
+    {
+      "vm_index": 61,
+      "scrambled_byte": 44,
+      "scrambled_byte_hex": "0x2c",
+      "handler_rva": 51418,
+      "handler_rva_hex": "0xc8da",
+      "operand_slots_consumed": 0,
+      "calls_jni": [
+        "CallStaticLongMethodA",
+        "DeleteLocalRef",
+        "GetObjectClass",
+        "IsSameObject",
+        "CallStaticIntMethodA",
+        "CallStaticFloatMethodA",
+        "CallStaticDoubleMethodA"
+      ],
+      "calls_vm_helper": [
+        "toLong",
+        "toInt",
+        "toFloat",
+        "toDouble"
+      ],
+      "tail_targets": [
+        "0xc210"
+      ],
+      "instr_count": 65,
+      "jvm_opcode_guess": "toInt-based op (iadd/isub/imul/idiv/iand/.../i2x)",
+      "confidence": "medium",
+      "evidence": "loads VM.toInt jmethodID then calls back to Java"
+    },
+    {
+      "vm_index": 62,
+      "scrambled_byte": 211,
+      "scrambled_byte_hex": "0xd3",
+      "handler_rva": 51297,
+      "handler_rva_hex": "0xc861",
+      "operand_slots_consumed": 0,
+      "calls_jni": [
+        "CallStaticIntMethodA",
+        "DeleteLocalRef",
+        "CallStaticLongMethodA"
+      ],
+      "calls_vm_helper": [
+        "toInt",
+        "toLong"
+      ],
+      "tail_targets": [
+        "0xc210"
+      ],
+      "instr_count": 65,
+      "jvm_opcode_guess": "toInt-based op (iadd/isub/imul/idiv/iand/.../i2x)",
+      "confidence": "medium",
+      "evidence": "loads VM.toInt jmethodID then calls back to Java"
+    },
+    {
+      "vm_index": 63,
+      "scrambled_byte": 87,
+      "scrambled_byte_hex": "0x57",
+      "handler_rva": 51297,
+      "handler_rva_hex": "0xc861",
+      "operand_slots_consumed": 0,
+      "calls_jni": [
+        "CallStaticIntMethodA",
+        "DeleteLocalRef",
+        "CallStaticLongMethodA"
+      ],
+      "calls_vm_helper": [
+        "toInt",
+        "toLong"
+      ],
+      "tail_targets": [
+        "0xc210"
+      ],
+      "instr_count": 65,
+      "jvm_opcode_guess": "toInt-based op (iadd/isub/imul/idiv/iand/.../i2x)",
+      "confidence": "medium",
+      "evidence": "loads VM.toInt jmethodID then calls back to Java"
+    },
+    {
+      "vm_index": 64,
+      "scrambled_byte": 203,
+      "scrambled_byte_hex": "0xcb",
+      "handler_rva": 51297,
+      "handler_rva_hex": "0xc861",
+      "operand_slots_consumed": 0,
+      "calls_jni": [
+        "CallStaticIntMethodA",
+        "DeleteLocalRef",
+        "CallStaticLongMethodA"
+      ],
+      "calls_vm_helper": [
+        "toInt",
+        "toLong"
+      ],
+      "tail_targets": [
+        "0xc210"
+      ],
+      "instr_count": 65,
+      "jvm_opcode_guess": "toInt-based op (iadd/isub/imul/idiv/iand/.../i2x)",
+      "confidence": "medium",
+      "evidence": "loads VM.toInt jmethodID then calls back to Java"
+    },
+    {
+      "vm_index": 65,
+      "scrambled_byte": 220,
+      "scrambled_byte_hex": "0xdc",
+      "handler_rva": 55037,
+      "handler_rva_hex": "0xd6fd",
+      "operand_slots_consumed": 0,
+      "calls_jni": [
+        "CallStaticObjectMethodA"
+      ],
+      "calls_vm_helper": [
+        "stack_pop_to_long"
+      ],
+      "tail_targets": [
+        "0xc210"
+      ],
+      "instr_count": 32,
+      "jvm_opcode_guess": "lneg / unary long op",
+      "confidence": "medium",
+      "evidence": "stack_pop_to_long, loop back"
+    },
+    {
+      "vm_index": 66,
+      "scrambled_byte": 6,
+      "scrambled_byte_hex": "0x06",
+      "handler_rva": 50412,
+      "handler_rva_hex": "0xc4ec",
+      "operand_slots_consumed": 0,
+      "calls_jni": [],
+      "calls_vm_helper": [],
+      "tail_targets": [],
+      "instr_count": 26,
+      "jvm_opcode_guess": "float arithmetic (fadd/fsub/fmul/fdiv/frem family)",
+      "confidence": "high",
+      "evidence": "binary float pop into xmm and secondary dispatch"
+    },
+    {
+      "vm_index": 67,
+      "scrambled_byte": 157,
+      "scrambled_byte_hex": "0x9d",
+      "handler_rva": 50412,
+      "handler_rva_hex": "0xc4ec",
+      "operand_slots_consumed": 0,
+      "calls_jni": [],
+      "calls_vm_helper": [],
+      "tail_targets": [],
+      "instr_count": 26,
+      "jvm_opcode_guess": "float arithmetic (fadd/fsub/fmul/fdiv/frem family)",
+      "confidence": "high",
+      "evidence": "binary float pop into xmm and secondary dispatch"
+    },
+    {
+      "vm_index": 68,
+      "scrambled_byte": 43,
+      "scrambled_byte_hex": "0x2b",
+      "handler_rva": 50412,
+      "handler_rva_hex": "0xc4ec",
+      "operand_slots_consumed": 0,
+      "calls_jni": [],
+      "calls_vm_helper": [],
+      "tail_targets": [],
+      "instr_count": 26,
+      "jvm_opcode_guess": "float arithmetic (fadd/fsub/fmul/fdiv/frem family)",
+      "confidence": "high",
+      "evidence": "binary float pop into xmm and secondary dispatch"
+    },
+    {
+      "vm_index": 69,
+      "scrambled_byte": 12,
+      "scrambled_byte_hex": "0x0c",
+      "handler_rva": 50412,
+      "handler_rva_hex": "0xc4ec",
+      "operand_slots_consumed": 0,
+      "calls_jni": [],
+      "calls_vm_helper": [],
+      "tail_targets": [],
+      "instr_count": 26,
+      "jvm_opcode_guess": "float arithmetic (fadd/fsub/fmul/fdiv/frem family)",
+      "confidence": "high",
+      "evidence": "binary float pop into xmm and secondary dispatch"
+    },
+    {
+      "vm_index": 70,
+      "scrambled_byte": 9,
+      "scrambled_byte_hex": "0x09",
+      "handler_rva": 50412,
+      "handler_rva_hex": "0xc4ec",
+      "operand_slots_consumed": 0,
+      "calls_jni": [],
+      "calls_vm_helper": [],
+      "tail_targets": [],
+      "instr_count": 26,
+      "jvm_opcode_guess": "float arithmetic (fadd/fsub/fmul/fdiv/frem family)",
+      "confidence": "high",
+      "evidence": "binary float pop into xmm and secondary dispatch"
+    },
+    {
+      "vm_index": 71,
+      "scrambled_byte": 69,
+      "scrambled_byte_hex": "0x45",
+      "handler_rva": 56706,
+      "handler_rva_hex": "0xdd82",
+      "operand_slots_consumed": 0,
+      "calls_jni": [],
+      "calls_vm_helper": [
+        "stack_pop_to_float"
+      ],
+      "tail_targets": [
+        "0xc210"
+      ],
+      "instr_count": 12,
+      "jvm_opcode_guess": "fneg / f2x",
+      "confidence": "medium",
+      "evidence": "stack_pop_to_float, no further JNI"
+    },
+    {
+      "vm_index": 72,
+      "scrambled_byte": 45,
+      "scrambled_byte_hex": "0x2d",
+      "handler_rva": 51901,
+      "handler_rva_hex": "0xcabd",
+      "operand_slots_consumed": 0,
+      "calls_jni": [
+        "CallStaticObjectMethodA",
+        "NewLocalRef"
+      ],
+      "calls_vm_helper": [],
+      "tail_targets": [
+        "0xc210"
+      ],
+      "instr_count": 47,
+      "jvm_opcode_guess": "fcmpg / fcmpl",
+      "confidence": "high",
+      "evidence": "binary 32-bit pop into xmm, push int or Integer"
+    },
+    {
+      "vm_index": 73,
+      "scrambled_byte": 91,
+      "scrambled_byte_hex": "0x5b",
+      "handler_rva": 51901,
+      "handler_rva_hex": "0xcabd",
+      "operand_slots_consumed": 0,
+      "calls_jni": [
+        "CallStaticObjectMethodA",
+        "NewLocalRef"
+      ],
+      "calls_vm_helper": [],
+      "tail_targets": [
+        "0xc210"
+      ],
+      "instr_count": 47,
+      "jvm_opcode_guess": "fcmpg / fcmpl",
+      "confidence": "high",
+      "evidence": "binary 32-bit pop into xmm, push int or Integer"
+    },
+    {
+      "vm_index": 74,
+      "scrambled_byte": 98,
+      "scrambled_byte_hex": "0x62",
+      "handler_rva": 50469,
+      "handler_rva_hex": "0xc525",
+      "operand_slots_consumed": 0,
+      "calls_jni": [],
+      "calls_vm_helper": [],
+      "tail_targets": [],
+      "instr_count": 26,
+      "jvm_opcode_guess": "double or long arithmetic (dadd/dsub/.../ladd/lcmp family)",
+      "confidence": "high",
+      "evidence": "binary 64-bit pop into xmm and secondary dispatch"
+    },
+    {
+      "vm_index": 75,
+      "scrambled_byte": 160,
+      "scrambled_byte_hex": "0xa0",
+      "handler_rva": 50469,
+      "handler_rva_hex": "0xc525",
+      "operand_slots_consumed": 0,
+      "calls_jni": [],
+      "calls_vm_helper": [],
+      "tail_targets": [],
+      "instr_count": 26,
+      "jvm_opcode_guess": "double or long arithmetic (dadd/dsub/.../ladd/lcmp family)",
+      "confidence": "high",
+      "evidence": "binary 64-bit pop into xmm and secondary dispatch"
+    },
+    {
+      "vm_index": 76,
+      "scrambled_byte": 167,
+      "scrambled_byte_hex": "0xa7",
+      "handler_rva": 50469,
+      "handler_rva_hex": "0xc525",
+      "operand_slots_consumed": 0,
+      "calls_jni": [],
+      "calls_vm_helper": [],
+      "tail_targets": [],
+      "instr_count": 26,
+      "jvm_opcode_guess": "double or long arithmetic (dadd/dsub/.../ladd/lcmp family)",
+      "confidence": "high",
+      "evidence": "binary 64-bit pop into xmm and secondary dispatch"
+    },
+    {
+      "vm_index": 77,
+      "scrambled_byte": 32,
+      "scrambled_byte_hex": "0x20",
+      "handler_rva": 50469,
+      "handler_rva_hex": "0xc525",
+      "operand_slots_consumed": 0,
+      "calls_jni": [],
+      "calls_vm_helper": [],
+      "tail_targets": [],
+      "instr_count": 26,
+      "jvm_opcode_guess": "double or long arithmetic (dadd/dsub/.../ladd/lcmp family)",
+      "confidence": "high",
+      "evidence": "binary 64-bit pop into xmm and secondary dispatch"
+    },
+    {
+      "vm_index": 78,
+      "scrambled_byte": 233,
+      "scrambled_byte_hex": "0xe9",
+      "handler_rva": 50469,
+      "handler_rva_hex": "0xc525",
+      "operand_slots_consumed": 0,
+      "calls_jni": [],
+      "calls_vm_helper": [],
+      "tail_targets": [],
+      "instr_count": 26,
+      "jvm_opcode_guess": "double or long arithmetic (dadd/dsub/.../ladd/lcmp family)",
+      "confidence": "high",
+      "evidence": "binary 64-bit pop into xmm and secondary dispatch"
+    },
+    {
+      "vm_index": 79,
+      "scrambled_byte": 18,
+      "scrambled_byte_hex": "0x12",
+      "handler_rva": 58017,
+      "handler_rva_hex": "0xe2a1",
+      "operand_slots_consumed": 0,
+      "calls_jni": [],
+      "calls_vm_helper": [
+        "stack_pop_to_double"
+      ],
+      "tail_targets": [
+        "0xc210"
+      ],
+      "instr_count": 12,
+      "jvm_opcode_guess": "dneg / d2x",
+      "confidence": "medium",
+      "evidence": "stack_pop_to_double, no further JNI"
+    },
+    {
+      "vm_index": 80,
+      "scrambled_byte": 110,
+      "scrambled_byte_hex": "0x6e",
+      "handler_rva": 52322,
+      "handler_rva_hex": "0xcc62",
+      "operand_slots_consumed": 0,
+      "calls_jni": [
+        "CallStaticObjectMethodA"
+      ],
+      "calls_vm_helper": [],
+      "tail_targets": [
+        "0xc210"
+      ],
+      "instr_count": 47,
+      "jvm_opcode_guess": "dcmpg / dcmpl / lcmp",
+      "confidence": "high",
+      "evidence": "binary 64-bit pop into xmm, push int or Integer"
+    },
+    {
+      "vm_index": 81,
+      "scrambled_byte": 120,
+      "scrambled_byte_hex": "0x78",
+      "handler_rva": 52322,
+      "handler_rva_hex": "0xcc62",
+      "operand_slots_consumed": 0,
+      "calls_jni": [
+        "CallStaticObjectMethodA"
+      ],
+      "calls_vm_helper": [],
+      "tail_targets": [
+        "0xc210"
+      ],
+      "instr_count": 47,
+      "jvm_opcode_guess": "dcmpg / dcmpl / lcmp",
+      "confidence": "high",
+      "evidence": "binary 64-bit pop into xmm, push int or Integer"
+    },
+    {
+      "vm_index": 82,
+      "scrambled_byte": 174,
+      "scrambled_byte_hex": "0xae",
+      "handler_rva": 50160,
+      "handler_rva_hex": "0xc3f0",
+      "operand_slots_consumed": 0,
+      "calls_jni": [
+        "CallStaticIntMethodA",
+        "DeleteLocalRef"
+      ],
+      "calls_vm_helper": [
+        "toInt"
+      ],
+      "tail_targets": [],
+      "instr_count": 27,
+      "jvm_opcode_guess": "toInt-based op (iadd/isub/imul/idiv/iand/.../i2x)",
+      "confidence": "medium",
+      "evidence": "loads VM.toInt jmethodID then calls back to Java"
+    },
+    {
+      "vm_index": 83,
+      "scrambled_byte": 102,
+      "scrambled_byte_hex": "0x66",
+      "handler_rva": 50160,
+      "handler_rva_hex": "0xc3f0",
+      "operand_slots_consumed": 0,
+      "calls_jni": [
+        "CallStaticIntMethodA",
+        "DeleteLocalRef"
+      ],
+      "calls_vm_helper": [
+        "toInt"
+      ],
+      "tail_targets": [],
+      "instr_count": 27,
+      "jvm_opcode_guess": "toInt-based op (iadd/isub/imul/idiv/iand/.../i2x)",
+      "confidence": "medium",
+      "evidence": "loads VM.toInt jmethodID then calls back to Java"
+    },
+    {
+      "vm_index": 84,
+      "scrambled_byte": 178,
+      "scrambled_byte_hex": "0xb2",
+      "handler_rva": 50160,
+      "handler_rva_hex": "0xc3f0",
+      "operand_slots_consumed": 0,
+      "calls_jni": [
+        "CallStaticIntMethodA",
+        "DeleteLocalRef"
+      ],
+      "calls_vm_helper": [
+        "toInt"
+      ],
+      "tail_targets": [],
+      "instr_count": 27,
+      "jvm_opcode_guess": "toInt-based op (iadd/isub/imul/idiv/iand/.../i2x)",
+      "confidence": "medium",
+      "evidence": "loads VM.toInt jmethodID then calls back to Java"
+    },
+    {
+      "vm_index": 85,
+      "scrambled_byte": 10,
+      "scrambled_byte_hex": "0x0a",
+      "handler_rva": 50160,
+      "handler_rva_hex": "0xc3f0",
+      "operand_slots_consumed": 0,
+      "calls_jni": [
+        "CallStaticIntMethodA",
+        "DeleteLocalRef"
+      ],
+      "calls_vm_helper": [
+        "toInt"
+      ],
+      "tail_targets": [],
+      "instr_count": 27,
+      "jvm_opcode_guess": "toInt-based op (iadd/isub/imul/idiv/iand/.../i2x)",
+      "confidence": "medium",
+      "evidence": "loads VM.toInt jmethodID then calls back to Java"
+    },
+    {
+      "vm_index": 86,
+      "scrambled_byte": 249,
+      "scrambled_byte_hex": "0xf9",
+      "handler_rva": 50160,
+      "handler_rva_hex": "0xc3f0",
+      "operand_slots_consumed": 0,
+      "calls_jni": [
+        "CallStaticIntMethodA",
+        "DeleteLocalRef"
+      ],
+      "calls_vm_helper": [
+        "toInt"
+      ],
+      "tail_targets": [],
+      "instr_count": 27,
+      "jvm_opcode_guess": "toInt-based op (iadd/isub/imul/idiv/iand/.../i2x)",
+      "confidence": "medium",
+      "evidence": "loads VM.toInt jmethodID then calls back to Java"
+    },
+    {
+      "vm_index": 87,
+      "scrambled_byte": 90,
+      "scrambled_byte_hex": "0x5a",
+      "handler_rva": 50160,
+      "handler_rva_hex": "0xc3f0",
+      "operand_slots_consumed": 0,
+      "calls_jni": [
+        "CallStaticIntMethodA",
+        "DeleteLocalRef"
+      ],
+      "calls_vm_helper": [
+        "toInt"
+      ],
+      "tail_targets": [],
+      "instr_count": 27,
+      "jvm_opcode_guess": "toInt-based op (iadd/isub/imul/idiv/iand/.../i2x)",
+      "confidence": "medium",
+      "evidence": "loads VM.toInt jmethodID then calls back to Java"
+    },
+    {
+      "vm_index": 88,
+      "scrambled_byte": 61,
+      "scrambled_byte_hex": "0x3d",
+      "handler_rva": 57167,
+      "handler_rva_hex": "0xdf4f",
+      "operand_slots_consumed": 0,
+      "calls_jni": [],
+      "calls_vm_helper": [
+        "stack_pop_to_object"
+      ],
+      "tail_targets": [
+        "0xc210"
+      ],
+      "instr_count": 10,
+      "jvm_opcode_guess": "ifnull / ifnonnull",
+      "confidence": "high",
+      "evidence": "stack_pop_to_object + null test + branch into goto handler"
+    },
+    {
+      "vm_index": 89,
+      "scrambled_byte": 234,
+      "scrambled_byte_hex": "0xea",
+      "handler_rva": 54549,
+      "handler_rva_hex": "0xd515",
+      "operand_slots_consumed": 1,
+      "calls_jni": [],
+      "calls_vm_helper": [
+        "stack_pop_to_object"
+      ],
+      "tail_targets": [
+        "0xc210"
+      ],
+      "instr_count": 10,
+      "jvm_opcode_guess": "astore/dstore/lstore/istore/fstore (local store)",
+      "confidence": "high",
+      "evidence": "calls ['stack_pop_to_object'] with 1 operand slot, no push"
+    },
+    {
+      "vm_index": 90,
+      "scrambled_byte": 188,
+      "scrambled_byte_hex": "0xbc",
+      "handler_rva": 54334,
+      "handler_rva_hex": "0xd43e",
+      "operand_slots_consumed": 1,
+      "calls_jni": [
+        "IsSameObject"
+      ],
+      "calls_vm_helper": [
+        "stack_pop_to_object"
+      ],
+      "tail_targets": [
+        "0xc210"
+      ],
+      "instr_count": 22,
+      "jvm_opcode_guess": "astore/dstore/lstore/istore/fstore (local store)",
+      "confidence": "high",
+      "evidence": "calls ['stack_pop_to_object'] with 1 operand slot, no push"
+    },
+    {
+      "vm_index": 91,
+      "scrambled_byte": 67,
+      "scrambled_byte_hex": "0x43",
+      "handler_rva": 57843,
+      "handler_rva_hex": "0xe1f3",
+      "operand_slots_consumed": 1,
+      "calls_jni": [
+        "IsSameObject"
+      ],
+      "calls_vm_helper": [
+        "stack_pop_to_object"
+      ],
+      "tail_targets": [
+        "0xc210"
+      ],
+      "instr_count": 22,
+      "jvm_opcode_guess": "astore/dstore/lstore/istore/fstore (local store)",
+      "confidence": "high",
+      "evidence": "calls ['stack_pop_to_object'] with 1 operand slot, no push"
+    },
+    {
+      "vm_index": 92,
+      "scrambled_byte": 71,
+      "scrambled_byte_hex": "0x47",
+      "handler_rva": 50654,
+      "handler_rva_hex": "0xc5de",
+      "operand_slots_consumed": 0,
+      "calls_jni": [
+        "NewLocalRef"
+      ],
+      "calls_vm_helper": [],
+      "tail_targets": [
+        "0xc210"
+      ],
+      "instr_count": 51,
+      "jvm_opcode_guess": "dup",
+      "confidence": "high",
+      "evidence": "no pc advance, NewLocalRef on top of stack"
+    },
+    {
+      "vm_index": 93,
+      "scrambled_byte": 198,
+      "scrambled_byte_hex": "0xc6",
+      "handler_rva": 50654,
+      "handler_rva_hex": "0xc5de",
+      "operand_slots_consumed": 0,
+      "calls_jni": [
+        "NewLocalRef"
+      ],
+      "calls_vm_helper": [],
+      "tail_targets": [
+        "0xc210"
+      ],
+      "instr_count": 51,
+      "jvm_opcode_guess": "dup",
+      "confidence": "high",
+      "evidence": "no pc advance, NewLocalRef on top of stack"
+    },
+    {
+      "vm_index": 94,
+      "scrambled_byte": 158,
+      "scrambled_byte_hex": "0x9e",
+      "handler_rva": 57933,
+      "handler_rva_hex": "0xe24d",
+      "operand_slots_consumed": 0,
+      "calls_jni": [],
+      "calls_vm_helper": [
+        "stack_pop_to_int"
+      ],
+      "tail_targets": [
+        "0xc210"
+      ],
+      "instr_count": 18,
+      "jvm_opcode_guess": "lookupswitch",
+      "confidence": "high",
+      "evidence": "stack_pop_to_int + multiple compares + computed pc"
+    },
+    {
+      "vm_index": 95,
+      "scrambled_byte": 219,
+      "scrambled_byte_hex": "0xdb",
+      "handler_rva": 55169,
+      "handler_rva_hex": "0xd781",
+      "operand_slots_consumed": 1,
+      "calls_jni": [
+        "GetObjectArrayElement",
+        "IsInstanceOf",
+        "SetObjectArrayElement"
+      ],
+      "calls_vm_helper": [
+        "res",
+        "stack_pop_to_object"
+      ],
+      "tail_targets": [
+        "0xc210"
+      ],
+      "instr_count": 51,
+      "jvm_opcode_guess": "ldc / getstatic / getfield (lazy resolution)",
+      "confidence": "high",
+      "evidence": "GetObjectArrayElement + IsInstanceOf + res + SetObjectArrayElement"
+    },
+    {
+      "vm_index": 96,
+      "scrambled_byte": 63,
+      "scrambled_byte_hex": "0x3f",
+      "handler_rva": 54197,
+      "handler_rva_hex": "0xd3b5",
+      "operand_slots_consumed": 3,
+      "calls_jni": [
+        "MonitorExit"
+      ],
+      "calls_vm_helper": [
+        "stack_pop_to_int"
+      ],
+      "tail_targets": [
+        "0xc210"
+      ],
+      "instr_count": 14,
+      "jvm_opcode_guess": "tableswitch / lookupswitch",
+      "confidence": "high",
+      "evidence": "stack_pop_to_int + compares + computed pc target"
+    },
+    {
+      "vm_index": 97,
+      "scrambled_byte": 56,
+      "scrambled_byte_hex": "0x38",
+      "handler_rva": 49924,
+      "handler_rva_hex": "0xc304",
+      "operand_slots_consumed": 0,
+      "calls_jni": [
+        "CallStaticIntMethodA",
+        "DeleteLocalRef",
+        "GetObjectClass",
+        "IsSameObject",
+        "vtable+0x658"
+      ],
+      "calls_vm_helper": [
+        "stack_pop_to_object",
+        "toInt"
+      ],
+      "tail_targets": [
+        "0xc210"
+      ],
+      "instr_count": 59,
+      "jvm_opcode_guess": "if_acmp* / unary if branch family",
+      "confidence": "high",
+      "evidence": "stack_pop_to_object + IsSameObject + secondary dispatch"
+    },
+    {
+      "vm_index": 98,
+      "scrambled_byte": 155,
+      "scrambled_byte_hex": "0x9b",
+      "handler_rva": 49924,
+      "handler_rva_hex": "0xc304",
+      "operand_slots_consumed": 0,
+      "calls_jni": [
+        "CallStaticIntMethodA",
+        "DeleteLocalRef",
+        "GetObjectClass",
+        "IsSameObject",
+        "vtable+0x658"
+      ],
+      "calls_vm_helper": [
+        "stack_pop_to_object",
+        "toInt"
+      ],
+      "tail_targets": [
+        "0xc210"
+      ],
+      "instr_count": 59,
+      "jvm_opcode_guess": "if_acmp* / unary if branch family",
+      "confidence": "high",
+      "evidence": "stack_pop_to_object + IsSameObject + secondary dispatch"
+    },
+    {
+      "vm_index": 99,
+      "scrambled_byte": 232,
+      "scrambled_byte_hex": "0xe8",
+      "handler_rva": 49924,
+      "handler_rva_hex": "0xc304",
+      "operand_slots_consumed": 0,
+      "calls_jni": [
+        "CallStaticIntMethodA",
+        "DeleteLocalRef",
+        "GetObjectClass",
+        "IsSameObject",
+        "vtable+0x658"
+      ],
+      "calls_vm_helper": [
+        "stack_pop_to_object",
+        "toInt"
+      ],
+      "tail_targets": [
+        "0xc210"
+      ],
+      "instr_count": 59,
+      "jvm_opcode_guess": "if_acmp* / unary if branch family",
+      "confidence": "high",
+      "evidence": "stack_pop_to_object + IsSameObject + secondary dispatch"
+    },
+    {
+      "vm_index": 100,
+      "scrambled_byte": 137,
+      "scrambled_byte_hex": "0x89",
+      "handler_rva": 50039,
+      "handler_rva_hex": "0xc377",
+      "operand_slots_consumed": 0,
+      "calls_jni": [
+        "CallStaticIntMethodA",
+        "GetObjectClass",
+        "IsSameObject",
+        "vtable+0x698"
+      ],
+      "calls_vm_helper": [
+        "stack_pop_to_object",
+        "toInt"
+      ],
+      "tail_targets": [
+        "0xc210"
+      ],
+      "instr_count": 61,
+      "jvm_opcode_guess": "if_acmp* / unary if branch family",
+      "confidence": "high",
+      "evidence": "stack_pop_to_object + IsSameObject + secondary dispatch"
+    },
+    {
+      "vm_index": 101,
+      "scrambled_byte": 138,
+      "scrambled_byte_hex": "0x8a",
+      "handler_rva": 50039,
+      "handler_rva_hex": "0xc377",
+      "operand_slots_consumed": 0,
+      "calls_jni": [
+        "CallStaticIntMethodA",
+        "GetObjectClass",
+        "IsSameObject",
+        "vtable+0x698"
+      ],
+      "calls_vm_helper": [
+        "stack_pop_to_object",
+        "toInt"
+      ],
+      "tail_targets": [
+        "0xc210"
+      ],
+      "instr_count": 61,
+      "jvm_opcode_guess": "if_acmp* / unary if branch family",
+      "confidence": "high",
+      "evidence": "stack_pop_to_object + IsSameObject + secondary dispatch"
+    },
+    {
+      "vm_index": 102,
+      "scrambled_byte": 78,
+      "scrambled_byte_hex": "0x4e",
+      "handler_rva": 50039,
+      "handler_rva_hex": "0xc377",
+      "operand_slots_consumed": 0,
+      "calls_jni": [
+        "CallStaticIntMethodA",
+        "GetObjectClass",
+        "IsSameObject",
+        "vtable+0x698"
+      ],
+      "calls_vm_helper": [
+        "stack_pop_to_object",
+        "toInt"
+      ],
+      "tail_targets": [
+        "0xc210"
+      ],
+      "instr_count": 61,
+      "jvm_opcode_guess": "if_acmp* / unary if branch family",
+      "confidence": "high",
+      "evidence": "stack_pop_to_object + IsSameObject + secondary dispatch"
+    },
+    {
+      "vm_index": 103,
+      "scrambled_byte": 115,
+      "scrambled_byte_hex": "0x73",
+      "handler_rva": 56811,
+      "handler_rva_hex": "0xddeb",
+      "operand_slots_consumed": 0,
+      "calls_jni": [
+        "GetObjectArrayElement",
+        "IsInstanceOf",
+        "SetObjectArrayElement",
+        "CallObjectMethodA",
+        "NewIntArray",
+        "CallStaticIntMethodA",
+        "DeleteLocalRef",
+        "vtable+0x698"
+      ],
+      "calls_vm_helper": [
+        "res",
+        "toInt"
+      ],
+      "tail_targets": [],
+      "instr_count": 106,
+      "jvm_opcode_guess": "invoke (virtual/special/static/interface family)",
+      "confidence": "medium",
+      "evidence": "res + CallObjectMethodA + ex pattern"
+    },
+    {
+      "vm_index": 104,
+      "scrambled_byte": 30,
+      "scrambled_byte_hex": "0x1e",
+      "handler_rva": 58131,
+      "handler_rva_hex": "0xe313",
+      "operand_slots_consumed": 13,
+      "calls_jni": [
+        "CallStaticIntMethodA",
+        "CallStaticFloatMethodA",
+        "DeleteLocalRef",
+        "CallStaticDoubleMethodA",
+        "CallStaticLongMethodA",
+        "NewLocalRef",
+        "ExceptionOccurred",
+        "ExceptionClear",
+        "CallObjectMethodA",
+        "vtable+0x680",
+        "CallStaticObjectMethodA",
+        "NewIntArray",
+        "IsSameObject",
+        "NewByteArray",
+        "NewFloatArray",
+        "NewDoubleArray",
+        "NewLongArray",
+        "NewCharArray",
+        "NewShortArray",
+        "NewObjectArray",
+        "Throw",
+        "FindClass"
+      ],
+      "calls_vm_helper": [
+        "stack_pop_to_object",
+        "toInt",
+        "toFloat",
+        "toDouble",
+        "toLong",
+        "ex"
+      ],
+      "tail_targets": [
+        "0xf4c5"
+      ],
+      "instr_count": 11,
+      "jvm_opcode_guess": "default/abort",
+      "confidence": "high",
+      "evidence": "handler entry is the dispatcher default exit at 0xe313"
+    },
+    {
+      "vm_index": 105,
+      "scrambled_byte": 126,
+      "scrambled_byte_hex": "0x7e",
+      "handler_rva": 58131,
+      "handler_rva_hex": "0xe313",
+      "operand_slots_consumed": 13,
+      "calls_jni": [
+        "CallStaticIntMethodA",
+        "CallStaticFloatMethodA",
+        "DeleteLocalRef",
+        "CallStaticDoubleMethodA",
+        "CallStaticLongMethodA",
+        "NewLocalRef",
+        "ExceptionOccurred",
+        "ExceptionClear",
+        "CallObjectMethodA",
+        "vtable+0x680",
+        "CallStaticObjectMethodA",
+        "NewIntArray",
+        "IsSameObject",
+        "NewByteArray",
+        "NewFloatArray",
+        "NewDoubleArray",
+        "NewLongArray",
+        "NewCharArray",
+        "NewShortArray",
+        "NewObjectArray",
+        "Throw",
+        "FindClass"
+      ],
+      "calls_vm_helper": [
+        "stack_pop_to_object",
+        "toInt",
+        "toFloat",
+        "toDouble",
+        "toLong",
+        "ex"
+      ],
+      "tail_targets": [
+        "0xf4c5"
+      ],
+      "instr_count": 11,
+      "jvm_opcode_guess": "default/abort",
+      "confidence": "high",
+      "evidence": "handler entry is the dispatcher default exit at 0xe313"
+    },
+    {
+      "vm_index": 106,
+      "scrambled_byte": 72,
+      "scrambled_byte_hex": "0x48",
+      "handler_rva": 58131,
+      "handler_rva_hex": "0xe313",
+      "operand_slots_consumed": 13,
+      "calls_jni": [
+        "CallStaticIntMethodA",
+        "CallStaticFloatMethodA",
+        "DeleteLocalRef",
+        "CallStaticDoubleMethodA",
+        "CallStaticLongMethodA",
+        "NewLocalRef",
+        "ExceptionOccurred",
+        "ExceptionClear",
+        "CallObjectMethodA",
+        "vtable+0x680",
+        "CallStaticObjectMethodA",
+        "NewIntArray",
+        "IsSameObject",
+        "NewByteArray",
+        "NewFloatArray",
+        "NewDoubleArray",
+        "NewLongArray",
+        "NewCharArray",
+        "NewShortArray",
+        "NewObjectArray",
+        "Throw",
+        "FindClass"
+      ],
+      "calls_vm_helper": [
+        "stack_pop_to_object",
+        "toInt",
+        "toFloat",
+        "toDouble",
+        "toLong",
+        "ex"
+      ],
+      "tail_targets": [
+        "0xf4c5"
+      ],
+      "instr_count": 11,
+      "jvm_opcode_guess": "default/abort",
+      "confidence": "high",
+      "evidence": "handler entry is the dispatcher default exit at 0xe313"
+    },
+    {
+      "vm_index": 107,
+      "scrambled_byte": 125,
+      "scrambled_byte_hex": "0x7d",
+      "handler_rva": 58131,
+      "handler_rva_hex": "0xe313",
+      "operand_slots_consumed": 13,
+      "calls_jni": [
+        "CallStaticIntMethodA",
+        "CallStaticFloatMethodA",
+        "DeleteLocalRef",
+        "CallStaticDoubleMethodA",
+        "CallStaticLongMethodA",
+        "NewLocalRef",
+        "ExceptionOccurred",
+        "ExceptionClear",
+        "CallObjectMethodA",
+        "vtable+0x680",
+        "CallStaticObjectMethodA",
+        "NewIntArray",
+        "IsSameObject",
+        "NewByteArray",
+        "NewFloatArray",
+        "NewDoubleArray",
+        "NewLongArray",
+        "NewCharArray",
+        "NewShortArray",
+        "NewObjectArray",
+        "Throw",
+        "FindClass"
+      ],
+      "calls_vm_helper": [
+        "stack_pop_to_object",
+        "toInt",
+        "toFloat",
+        "toDouble",
+        "toLong",
+        "ex"
+      ],
+      "tail_targets": [
+        "0xf4c5"
+      ],
+      "instr_count": 11,
+      "jvm_opcode_guess": "default/abort",
+      "confidence": "high",
+      "evidence": "handler entry is the dispatcher default exit at 0xe313"
+    },
+    {
+      "vm_index": 108,
+      "scrambled_byte": 251,
+      "scrambled_byte_hex": "0xfb",
+      "handler_rva": 58131,
+      "handler_rva_hex": "0xe313",
+      "operand_slots_consumed": 13,
+      "calls_jni": [
+        "CallStaticIntMethodA",
+        "CallStaticFloatMethodA",
+        "DeleteLocalRef",
+        "CallStaticDoubleMethodA",
+        "CallStaticLongMethodA",
+        "NewLocalRef",
+        "ExceptionOccurred",
+        "ExceptionClear",
+        "CallObjectMethodA",
+        "vtable+0x680",
+        "CallStaticObjectMethodA",
+        "NewIntArray",
+        "IsSameObject",
+        "NewByteArray",
+        "NewFloatArray",
+        "NewDoubleArray",
+        "NewLongArray",
+        "NewCharArray",
+        "NewShortArray",
+        "NewObjectArray",
+        "Throw",
+        "FindClass"
+      ],
+      "calls_vm_helper": [
+        "stack_pop_to_object",
+        "toInt",
+        "toFloat",
+        "toDouble",
+        "toLong",
+        "ex"
+      ],
+      "tail_targets": [
+        "0xf4c5"
+      ],
+      "instr_count": 11,
+      "jvm_opcode_guess": "default/abort",
+      "confidence": "high",
+      "evidence": "handler entry is the dispatcher default exit at 0xe313"
+    },
+    {
+      "vm_index": 109,
+      "scrambled_byte": 236,
+      "scrambled_byte_hex": "0xec",
+      "handler_rva": 58131,
+      "handler_rva_hex": "0xe313",
+      "operand_slots_consumed": 13,
+      "calls_jni": [
+        "CallStaticIntMethodA",
+        "CallStaticFloatMethodA",
+        "DeleteLocalRef",
+        "CallStaticDoubleMethodA",
+        "CallStaticLongMethodA",
+        "NewLocalRef",
+        "ExceptionOccurred",
+        "ExceptionClear",
+        "CallObjectMethodA",
+        "vtable+0x680",
+        "CallStaticObjectMethodA",
+        "NewIntArray",
+        "IsSameObject",
+        "NewByteArray",
+        "NewFloatArray",
+        "NewDoubleArray",
+        "NewLongArray",
+        "NewCharArray",
+        "NewShortArray",
+        "NewObjectArray",
+        "Throw",
+        "FindClass"
+      ],
+      "calls_vm_helper": [
+        "stack_pop_to_object",
+        "toInt",
+        "toFloat",
+        "toDouble",
+        "toLong",
+        "ex"
+      ],
+      "tail_targets": [
+        "0xf4c5"
+      ],
+      "instr_count": 11,
+      "jvm_opcode_guess": "default/abort",
+      "confidence": "high",
+      "evidence": "handler entry is the dispatcher default exit at 0xe313"
+    },
+    {
+      "vm_index": 110,
+      "scrambled_byte": 213,
+      "scrambled_byte_hex": "0xd5",
+      "handler_rva": 58131,
+      "handler_rva_hex": "0xe313",
+      "operand_slots_consumed": 13,
+      "calls_jni": [
+        "CallStaticIntMethodA",
+        "CallStaticFloatMethodA",
+        "DeleteLocalRef",
+        "CallStaticDoubleMethodA",
+        "CallStaticLongMethodA",
+        "NewLocalRef",
+        "ExceptionOccurred",
+        "ExceptionClear",
+        "CallObjectMethodA",
+        "vtable+0x680",
+        "CallStaticObjectMethodA",
+        "NewIntArray",
+        "IsSameObject",
+        "NewByteArray",
+        "NewFloatArray",
+        "NewDoubleArray",
+        "NewLongArray",
+        "NewCharArray",
+        "NewShortArray",
+        "NewObjectArray",
+        "Throw",
+        "FindClass"
+      ],
+      "calls_vm_helper": [
+        "stack_pop_to_object",
+        "toInt",
+        "toFloat",
+        "toDouble",
+        "toLong",
+        "ex"
+      ],
+      "tail_targets": [
+        "0xf4c5"
+      ],
+      "instr_count": 11,
+      "jvm_opcode_guess": "default/abort",
+      "confidence": "high",
+      "evidence": "handler entry is the dispatcher default exit at 0xe313"
+    },
+    {
+      "vm_index": 111,
+      "scrambled_byte": 223,
+      "scrambled_byte_hex": "0xdf",
+      "handler_rva": 58131,
+      "handler_rva_hex": "0xe313",
+      "operand_slots_consumed": 13,
+      "calls_jni": [
+        "CallStaticIntMethodA",
+        "CallStaticFloatMethodA",
+        "DeleteLocalRef",
+        "CallStaticDoubleMethodA",
+        "CallStaticLongMethodA",
+        "NewLocalRef",
+        "ExceptionOccurred",
+        "ExceptionClear",
+        "CallObjectMethodA",
+        "vtable+0x680",
+        "CallStaticObjectMethodA",
+        "NewIntArray",
+        "IsSameObject",
+        "NewByteArray",
+        "NewFloatArray",
+        "NewDoubleArray",
+        "NewLongArray",
+        "NewCharArray",
+        "NewShortArray",
+        "NewObjectArray",
+        "Throw",
+        "FindClass"
+      ],
+      "calls_vm_helper": [
+        "stack_pop_to_object",
+        "toInt",
+        "toFloat",
+        "toDouble",
+        "toLong",
+        "ex"
+      ],
+      "tail_targets": [
+        "0xf4c5"
+      ],
+      "instr_count": 11,
+      "jvm_opcode_guess": "default/abort",
+      "confidence": "high",
+      "evidence": "handler entry is the dispatcher default exit at 0xe313"
+    },
+    {
+      "vm_index": 112,
+      "scrambled_byte": 50,
+      "scrambled_byte_hex": "0x32",
+      "handler_rva": 58131,
+      "handler_rva_hex": "0xe313",
+      "operand_slots_consumed": 13,
+      "calls_jni": [
+        "CallStaticIntMethodA",
+        "CallStaticFloatMethodA",
+        "DeleteLocalRef",
+        "CallStaticDoubleMethodA",
+        "CallStaticLongMethodA",
+        "NewLocalRef",
+        "ExceptionOccurred",
+        "ExceptionClear",
+        "CallObjectMethodA",
+        "vtable+0x680",
+        "CallStaticObjectMethodA",
+        "NewIntArray",
+        "IsSameObject",
+        "NewByteArray",
+        "NewFloatArray",
+        "NewDoubleArray",
+        "NewLongArray",
+        "NewCharArray",
+        "NewShortArray",
+        "NewObjectArray",
+        "Throw",
+        "FindClass"
+      ],
+      "calls_vm_helper": [
+        "stack_pop_to_object",
+        "toInt",
+        "toFloat",
+        "toDouble",
+        "toLong",
+        "ex"
+      ],
+      "tail_targets": [
+        "0xf4c5"
+      ],
+      "instr_count": 11,
+      "jvm_opcode_guess": "default/abort",
+      "confidence": "high",
+      "evidence": "handler entry is the dispatcher default exit at 0xe313"
+    },
+    {
+      "vm_index": 113,
+      "scrambled_byte": 57,
+      "scrambled_byte_hex": "0x39",
+      "handler_rva": 58131,
+      "handler_rva_hex": "0xe313",
+      "operand_slots_consumed": 13,
+      "calls_jni": [
+        "CallStaticIntMethodA",
+        "CallStaticFloatMethodA",
+        "DeleteLocalRef",
+        "CallStaticDoubleMethodA",
+        "CallStaticLongMethodA",
+        "NewLocalRef",
+        "ExceptionOccurred",
+        "ExceptionClear",
+        "CallObjectMethodA",
+        "vtable+0x680",
+        "CallStaticObjectMethodA",
+        "NewIntArray",
+        "IsSameObject",
+        "NewByteArray",
+        "NewFloatArray",
+        "NewDoubleArray",
+        "NewLongArray",
+        "NewCharArray",
+        "NewShortArray",
+        "NewObjectArray",
+        "Throw",
+        "FindClass"
+      ],
+      "calls_vm_helper": [
+        "stack_pop_to_object",
+        "toInt",
+        "toFloat",
+        "toDouble",
+        "toLong",
+        "ex"
+      ],
+      "tail_targets": [
+        "0xf4c5"
+      ],
+      "instr_count": 11,
+      "jvm_opcode_guess": "default/abort",
+      "confidence": "high",
+      "evidence": "handler entry is the dispatcher default exit at 0xe313"
+    },
+    {
+      "vm_index": 114,
+      "scrambled_byte": 86,
+      "scrambled_byte_hex": "0x56",
+      "handler_rva": 58131,
+      "handler_rva_hex": "0xe313",
+      "operand_slots_consumed": 13,
+      "calls_jni": [
+        "CallStaticIntMethodA",
+        "CallStaticFloatMethodA",
+        "DeleteLocalRef",
+        "CallStaticDoubleMethodA",
+        "CallStaticLongMethodA",
+        "NewLocalRef",
+        "ExceptionOccurred",
+        "ExceptionClear",
+        "CallObjectMethodA",
+        "vtable+0x680",
+        "CallStaticObjectMethodA",
+        "NewIntArray",
+        "IsSameObject",
+        "NewByteArray",
+        "NewFloatArray",
+        "NewDoubleArray",
+        "NewLongArray",
+        "NewCharArray",
+        "NewShortArray",
+        "NewObjectArray",
+        "Throw",
+        "FindClass"
+      ],
+      "calls_vm_helper": [
+        "stack_pop_to_object",
+        "toInt",
+        "toFloat",
+        "toDouble",
+        "toLong",
+        "ex"
+      ],
+      "tail_targets": [
+        "0xf4c5"
+      ],
+      "instr_count": 11,
+      "jvm_opcode_guess": "default/abort",
+      "confidence": "high",
+      "evidence": "handler entry is the dispatcher default exit at 0xe313"
+    },
+    {
+      "vm_index": 115,
+      "scrambled_byte": 124,
+      "scrambled_byte_hex": "0x7c",
+      "handler_rva": 58131,
+      "handler_rva_hex": "0xe313",
+      "operand_slots_consumed": 13,
+      "calls_jni": [
+        "CallStaticIntMethodA",
+        "CallStaticFloatMethodA",
+        "DeleteLocalRef",
+        "CallStaticDoubleMethodA",
+        "CallStaticLongMethodA",
+        "NewLocalRef",
+        "ExceptionOccurred",
+        "ExceptionClear",
+        "CallObjectMethodA",
+        "vtable+0x680",
+        "CallStaticObjectMethodA",
+        "NewIntArray",
+        "IsSameObject",
+        "NewByteArray",
+        "NewFloatArray",
+        "NewDoubleArray",
+        "NewLongArray",
+        "NewCharArray",
+        "NewShortArray",
+        "NewObjectArray",
+        "Throw",
+        "FindClass"
+      ],
+      "calls_vm_helper": [
+        "stack_pop_to_object",
+        "toInt",
+        "toFloat",
+        "toDouble",
+        "toLong",
+        "ex"
+      ],
+      "tail_targets": [
+        "0xf4c5"
+      ],
+      "instr_count": 11,
+      "jvm_opcode_guess": "default/abort",
+      "confidence": "high",
+      "evidence": "handler entry is the dispatcher default exit at 0xe313"
+    },
+    {
+      "vm_index": 116,
+      "scrambled_byte": 243,
+      "scrambled_byte_hex": "0xf3",
+      "handler_rva": 58131,
+      "handler_rva_hex": "0xe313",
+      "operand_slots_consumed": 13,
+      "calls_jni": [
+        "CallStaticIntMethodA",
+        "CallStaticFloatMethodA",
+        "DeleteLocalRef",
+        "CallStaticDoubleMethodA",
+        "CallStaticLongMethodA",
+        "NewLocalRef",
+        "ExceptionOccurred",
+        "ExceptionClear",
+        "CallObjectMethodA",
+        "vtable+0x680",
+        "CallStaticObjectMethodA",
+        "NewIntArray",
+        "IsSameObject",
+        "NewByteArray",
+        "NewFloatArray",
+        "NewDoubleArray",
+        "NewLongArray",
+        "NewCharArray",
+        "NewShortArray",
+        "NewObjectArray",
+        "Throw",
+        "FindClass"
+      ],
+      "calls_vm_helper": [
+        "stack_pop_to_object",
+        "toInt",
+        "toFloat",
+        "toDouble",
+        "toLong",
+        "ex"
+      ],
+      "tail_targets": [
+        "0xf4c5"
+      ],
+      "instr_count": 11,
+      "jvm_opcode_guess": "default/abort",
+      "confidence": "high",
+      "evidence": "handler entry is the dispatcher default exit at 0xe313"
+    },
+    {
+      "vm_index": 117,
+      "scrambled_byte": 214,
+      "scrambled_byte_hex": "0xd6",
+      "handler_rva": 58131,
+      "handler_rva_hex": "0xe313",
+      "operand_slots_consumed": 13,
+      "calls_jni": [
+        "CallStaticIntMethodA",
+        "CallStaticFloatMethodA",
+        "DeleteLocalRef",
+        "CallStaticDoubleMethodA",
+        "CallStaticLongMethodA",
+        "NewLocalRef",
+        "ExceptionOccurred",
+        "ExceptionClear",
+        "CallObjectMethodA",
+        "vtable+0x680",
+        "CallStaticObjectMethodA",
+        "NewIntArray",
+        "IsSameObject",
+        "NewByteArray",
+        "NewFloatArray",
+        "NewDoubleArray",
+        "NewLongArray",
+        "NewCharArray",
+        "NewShortArray",
+        "NewObjectArray",
+        "Throw",
+        "FindClass"
+      ],
+      "calls_vm_helper": [
+        "stack_pop_to_object",
+        "toInt",
+        "toFloat",
+        "toDouble",
+        "toLong",
+        "ex"
+      ],
+      "tail_targets": [
+        "0xf4c5"
+      ],
+      "instr_count": 11,
+      "jvm_opcode_guess": "default/abort",
+      "confidence": "high",
+      "evidence": "handler entry is the dispatcher default exit at 0xe313"
+    },
+    {
+      "vm_index": 118,
+      "scrambled_byte": 5,
+      "scrambled_byte_hex": "0x05",
+      "handler_rva": 58131,
+      "handler_rva_hex": "0xe313",
+      "operand_slots_consumed": 13,
+      "calls_jni": [
+        "CallStaticIntMethodA",
+        "CallStaticFloatMethodA",
+        "DeleteLocalRef",
+        "CallStaticDoubleMethodA",
+        "CallStaticLongMethodA",
+        "NewLocalRef",
+        "ExceptionOccurred",
+        "ExceptionClear",
+        "CallObjectMethodA",
+        "vtable+0x680",
+        "CallStaticObjectMethodA",
+        "NewIntArray",
+        "IsSameObject",
+        "NewByteArray",
+        "NewFloatArray",
+        "NewDoubleArray",
+        "NewLongArray",
+        "NewCharArray",
+        "NewShortArray",
+        "NewObjectArray",
+        "Throw",
+        "FindClass"
+      ],
+      "calls_vm_helper": [
+        "stack_pop_to_object",
+        "toInt",
+        "toFloat",
+        "toDouble",
+        "toLong",
+        "ex"
+      ],
+      "tail_targets": [
+        "0xf4c5"
+      ],
+      "instr_count": 11,
+      "jvm_opcode_guess": "default/abort",
+      "confidence": "high",
+      "evidence": "handler entry is the dispatcher default exit at 0xe313"
+    },
+    {
+      "vm_index": 119,
+      "scrambled_byte": 31,
+      "scrambled_byte_hex": "0x1f",
+      "handler_rva": 54685,
+      "handler_rva_hex": "0xd59d",
+      "operand_slots_consumed": 0,
+      "calls_jni": [],
+      "calls_vm_helper": [],
+      "tail_targets": [
+        "0xc210"
+      ],
+      "instr_count": 8,
+      "jvm_opcode_guess": "swap",
+      "confidence": "high",
+      "evidence": "exchanges two adjacent stack slots via movups"
+    },
+    {
+      "vm_index": 120,
+      "scrambled_byte": 107,
+      "scrambled_byte_hex": "0x6b",
+      "handler_rva": 52379,
+      "handler_rva_hex": "0xcc9b",
+      "operand_slots_consumed": 0,
+      "calls_jni": [
+        "NewLocalRef"
+      ],
+      "calls_vm_helper": [],
+      "tail_targets": [
+        "0xc210"
+      ],
+      "instr_count": 35,
+      "jvm_opcode_guess": "dup",
+      "confidence": "high",
+      "evidence": "no pc advance, NewLocalRef on top of stack"
+    },
+    {
+      "vm_index": 121,
+      "scrambled_byte": 244,
+      "scrambled_byte_hex": "0xf4",
+      "handler_rva": 52900,
+      "handler_rva_hex": "0xcea4",
+      "operand_slots_consumed": 3,
+      "calls_jni": [
+        "MonitorEnter",
+        "GetObjectClass",
+        "IsSameObject",
+        "vtable+0x658",
+        "vtable+0x640",
+        "vtable+0x698",
+        "ExceptionOccurred",
+        "CallObjectMethodA",
+        "FindClass",
+        "GetStaticFieldID",
+        "GetStaticObjectField",
+        "NewGlobalRef",
+        "CallStaticIntMethodA",
+        "DeleteLocalRef",
+        "CallStaticObjectMethodA",
+        "CallStaticFloatMethodA",
+        "CallStaticDoubleMethodA",
+        "NewLocalRef"
+      ],
+      "calls_vm_helper": [
+        "stack_pop_to_object",
+        "toInt",
+        "toFloat",
+        "toDouble"
+      ],
+      "tail_targets": [
+        "0xc210"
+      ],
+      "instr_count": 11,
+      "jvm_opcode_guess": "monitorenter",
+      "confidence": "high",
+      "evidence": "JNI MonitorEnter on top-of-stack object"
+    },
+    {
+      "vm_index": 122,
+      "scrambled_byte": 84,
+      "scrambled_byte_hex": "0x54",
+      "handler_rva": 52900,
+      "handler_rva_hex": "0xcea4",
+      "operand_slots_consumed": 3,
+      "calls_jni": [
+        "MonitorEnter",
+        "GetObjectClass",
+        "IsSameObject",
+        "vtable+0x658",
+        "vtable+0x640",
+        "vtable+0x698",
+        "ExceptionOccurred",
+        "CallObjectMethodA",
+        "FindClass",
+        "GetStaticFieldID",
+        "GetStaticObjectField",
+        "NewGlobalRef",
+        "CallStaticIntMethodA",
+        "DeleteLocalRef",
+        "CallStaticObjectMethodA",
+        "CallStaticFloatMethodA",
+        "CallStaticDoubleMethodA",
+        "NewLocalRef"
+      ],
+      "calls_vm_helper": [
+        "stack_pop_to_object",
+        "toInt",
+        "toFloat",
+        "toDouble"
+      ],
+      "tail_targets": [
+        "0xc210"
+      ],
+      "instr_count": 11,
+      "jvm_opcode_guess": "monitorenter",
+      "confidence": "high",
+      "evidence": "JNI MonitorEnter on top-of-stack object"
+    },
+    {
+      "vm_index": 123,
+      "scrambled_byte": 129,
+      "scrambled_byte_hex": "0x81",
+      "handler_rva": 54742,
+      "handler_rva_hex": "0xd5d6",
+      "operand_slots_consumed": 0,
+      "calls_jni": [],
+      "calls_vm_helper": [],
+      "tail_targets": [
+        "0xc210"
+      ],
+      "instr_count": 7,
+      "jvm_opcode_guess": "aconst_null",
+      "confidence": "high",
+      "evidence": "writes null (rax+0x1038 = 0) with tag 4"
+    },
+    {
+      "vm_index": 124,
+      "scrambled_byte": 114,
+      "scrambled_byte_hex": "0x72",
+      "handler_rva": 58088,
+      "handler_rva_hex": "0xe2e8",
+      "operand_slots_consumed": 0,
+      "calls_jni": [],
+      "calls_vm_helper": [],
+      "tail_targets": [
+        "0xc210"
+      ],
+      "instr_count": 7,
+      "jvm_opcode_guess": "iconst_m1",
+      "confidence": "high",
+      "evidence": "hard-codes int -1 into the stack, tag 0"
+    },
+    {
+      "vm_index": 125,
+      "scrambled_byte": 112,
+      "scrambled_byte_hex": "0x70",
+      "handler_rva": 54599,
+      "handler_rva_hex": "0xd547",
+      "operand_slots_consumed": 0,
+      "calls_jni": [],
+      "calls_vm_helper": [],
+      "tail_targets": [
+        "0xc210"
+      ],
+      "instr_count": 7,
+      "jvm_opcode_guess": "iconst_0",
+      "confidence": "high",
+      "evidence": "hard-codes int 0 into the stack, tag 0"
+    },
+    {
+      "vm_index": 126,
+      "scrambled_byte": 20,
+      "scrambled_byte_hex": "0x14",
+      "handler_rva": 56559,
+      "handler_rva_hex": "0xdcef",
+      "operand_slots_consumed": 0,
+      "calls_jni": [],
+      "calls_vm_helper": [],
+      "tail_targets": [
+        "0xc210"
+      ],
+      "instr_count": 7,
+      "jvm_opcode_guess": "iconst_1",
+      "confidence": "high",
+      "evidence": "hard-codes int 1 into the stack, tag 0"
+    },
+    {
+      "vm_index": 127,
+      "scrambled_byte": 180,
+      "scrambled_byte_hex": "0xb4",
+      "handler_rva": 54291,
+      "handler_rva_hex": "0xd413",
+      "operand_slots_consumed": 0,
+      "calls_jni": [],
+      "calls_vm_helper": [],
+      "tail_targets": [
+        "0xc210"
+      ],
+      "instr_count": 7,
+      "jvm_opcode_guess": "iconst_2",
+      "confidence": "high",
+      "evidence": "hard-codes int 2 into the stack, tag 0"
+    },
+    {
+      "vm_index": 128,
+      "scrambled_byte": 3,
+      "scrambled_byte_hex": "0x03",
+      "handler_rva": 54642,
+      "handler_rva_hex": "0xd572",
+      "operand_slots_consumed": 0,
+      "calls_jni": [],
+      "calls_vm_helper": [],
+      "tail_targets": [
+        "0xc210"
+      ],
+      "instr_count": 7,
+      "jvm_opcode_guess": "iconst_3",
+      "confidence": "high",
+      "evidence": "hard-codes int 3 into the stack, tag 0"
+    },
+    {
+      "vm_index": 129,
+      "scrambled_byte": 181,
+      "scrambled_byte_hex": "0xb5",
+      "handler_rva": 54154,
+      "handler_rva_hex": "0xd38a",
+      "operand_slots_consumed": 0,
+      "calls_jni": [],
+      "calls_vm_helper": [],
+      "tail_targets": [
+        "0xc210"
+      ],
+      "instr_count": 7,
+      "jvm_opcode_guess": "iconst_4",
+      "confidence": "high",
+      "evidence": "hard-codes int 4 into the stack, tag 0"
+    },
+    {
+      "vm_index": 130,
+      "scrambled_byte": 248,
+      "scrambled_byte_hex": "0xf8",
+      "handler_rva": 55503,
+      "handler_rva_hex": "0xd8cf",
+      "operand_slots_consumed": 0,
+      "calls_jni": [],
+      "calls_vm_helper": [],
+      "tail_targets": [
+        "0xc210"
+      ],
+      "instr_count": 7,
+      "jvm_opcode_guess": "iconst_5",
+      "confidence": "high",
+      "evidence": "hard-codes int 5 into the stack, tag 0"
+    },
+    {
+      "vm_index": 131,
+      "scrambled_byte": 229,
+      "scrambled_byte_hex": "0xe5",
+      "handler_rva": 50654,
+      "handler_rva_hex": "0xc5de",
+      "operand_slots_consumed": 0,
+      "calls_jni": [
+        "NewLocalRef"
+      ],
+      "calls_vm_helper": [],
+      "tail_targets": [
+        "0xc210"
+      ],
+      "instr_count": 51,
+      "jvm_opcode_guess": "dup",
+      "confidence": "high",
+      "evidence": "no pc advance, NewLocalRef on top of stack"
+    }
+  ]
+}

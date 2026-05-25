@@ -1,0 +1,2556 @@
+{
+  "jar": "obf-test-1.0-SNAPSHOT-obf.jar",
+  "banner": "qProtect 2.0.0-CB-7':\";<0",
+  "vm_classfile_present": true,
+  "vm_dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;",
+  "native_libs": {
+    "windows-x86_64": "dev/mdma/qprotect/runtime/native/windows-x86_64/vm.dll",
+    "linux-x86_64": "dev/mdma/qprotect/runtime/native/linux-x86_64/libvm.so",
+    "linux-aarch64": "dev/mdma/qprotect/runtime/native/linux-aarch64/libvm.so",
+    "macos-x86_64": "dev/mdma/qprotect/runtime/native/macos-x86_64/libvm.dylib",
+    "macos-aarch64": "dev/mdma/qprotect/runtime/native/macos-aarch64/libvm.dylib"
+  },
+  "classes": [
+    {
+      "name": "codes/som/oof4j/fizzbuzz/enterprise/EnterpriseFizzBuzzCommandLineResultSubscriber",
+      "has_vm_payload": true,
+      "has_load_vm_clinit": true,
+      "dispatch_sites": [
+        {
+          "owner": "codes/som/oof4j/fizzbuzz/enterprise/EnterpriseFizzBuzzCommandLineResultSubscriber",
+          "stub_method": "<init>",
+          "stub_descriptor": "(Ljava/io/PrintStream;)V",
+          "key": "codes.som.oof4j.fizzbuzz.enterprise.EnterpriseFizzBuzzCommandLineResultSubscriber/IliIlllilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "codes/som/oof4j/fizzbuzz/enterprise/EnterpriseFizzBuzzCommandLineResultSubscriber",
+          "stub_method": "onResult",
+          "stub_descriptor": "(Lcodes/som/oof4j/fizzbuzz/enterprise/results/FizzBuzzResult;)V",
+          "key": "codes.som.oof4j.fizzbuzz.enterprise.EnterpriseFizzBuzzCommandLineResultSubscriber/liiiIIllIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        }
+      ]
+    },
+    {
+      "name": "codes/som/oof4j/fizzbuzz/enterprise/EnterpriseFizzBuzzExecutionEnvironment",
+      "has_vm_payload": true,
+      "has_load_vm_clinit": true,
+      "dispatch_sites": [
+        {
+          "owner": "codes/som/oof4j/fizzbuzz/enterprise/EnterpriseFizzBuzzExecutionEnvironment",
+          "stub_method": "<init>",
+          "stub_descriptor": "()V",
+          "key": "codes.som.oof4j.fizzbuzz.enterprise.EnterpriseFizzBuzzExecutionEnvironment/IliIlllilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "codes/som/oof4j/fizzbuzz/enterprise/EnterpriseFizzBuzzExecutionEnvironment",
+          "stub_method": "getInstance",
+          "stub_descriptor": "()Lcodes/som/oof4j/fizzbuzz/enterprise/EnterpriseFizzBuzzExecutionEnvironment;",
+          "key": "codes.som.oof4j.fizzbuzz.enterprise.EnterpriseFizzBuzzExecutionEnvironment/liiiIIllIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "codes/som/oof4j/fizzbuzz/enterprise/EnterpriseFizzBuzzExecutionEnvironment",
+          "stub_method": "getIterations",
+          "stub_descriptor": "()I",
+          "key": "codes.som.oof4j.fizzbuzz.enterprise.EnterpriseFizzBuzzExecutionEnvironment/iIlIlllllill",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "codes/som/oof4j/fizzbuzz/enterprise/EnterpriseFizzBuzzExecutionEnvironment",
+          "stub_method": "setIterations",
+          "stub_descriptor": "(I)V",
+          "key": "codes.som.oof4j.fizzbuzz.enterprise.EnterpriseFizzBuzzExecutionEnvironment/IilliliilIIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "codes/som/oof4j/fizzbuzz/enterprise/EnterpriseFizzBuzzExecutionEnvironment",
+          "stub_method": "<clinit>",
+          "stub_descriptor": "()V",
+          "key": "codes.som.oof4j.fizzbuzz.enterprise.EnterpriseFizzBuzzExecutionEnvironment/lIiiIiIlilli",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        }
+      ]
+    },
+    {
+      "name": "codes/som/oof4j/fizzbuzz/enterprise/computation/EnterpriseFizzBuzzComputationFactory",
+      "has_vm_payload": true,
+      "has_load_vm_clinit": true,
+      "dispatch_sites": [
+        {
+          "owner": "codes/som/oof4j/fizzbuzz/enterprise/computation/EnterpriseFizzBuzzComputationFactory",
+          "stub_method": "<init>",
+          "stub_descriptor": "()V",
+          "key": "codes.som.oof4j.fizzbuzz.enterprise.computation.EnterpriseFizzBuzzComputationFactory/IliIlllilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "codes/som/oof4j/fizzbuzz/enterprise/computation/EnterpriseFizzBuzzComputationFactory",
+          "stub_method": "buildComputationTask",
+          "stub_descriptor": "()Lcodes/som/oof4j/fizzbuzz/enterprise/computation/EnterpriseFizzBuzzComputationTask;",
+          "key": "codes.som.oof4j.fizzbuzz.enterprise.computation.EnterpriseFizzBuzzComputationFactory/liiiIIllIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        }
+      ]
+    },
+    {
+      "name": "codes/som/oof4j/fizzbuzz/enterprise/computation/EnterpriseFizzBuzzComputationTask",
+      "has_vm_payload": true,
+      "has_load_vm_clinit": true,
+      "dispatch_sites": [
+        {
+          "owner": "codes/som/oof4j/fizzbuzz/enterprise/computation/EnterpriseFizzBuzzComputationTask",
+          "stub_method": "<init>",
+          "stub_descriptor": "(I)V",
+          "key": "codes.som.oof4j.fizzbuzz.enterprise.computation.EnterpriseFizzBuzzComputationTask/IliIlllilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "codes/som/oof4j/fizzbuzz/enterprise/computation/EnterpriseFizzBuzzComputationTask",
+          "stub_method": "run",
+          "stub_descriptor": "()V",
+          "key": "codes.som.oof4j.fizzbuzz.enterprise.computation.EnterpriseFizzBuzzComputationTask/liiiIIllIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "codes/som/oof4j/fizzbuzz/enterprise/computation/EnterpriseFizzBuzzComputationTask",
+          "stub_method": "execute",
+          "stub_descriptor": "()V",
+          "key": "codes.som.oof4j.fizzbuzz.enterprise.computation.EnterpriseFizzBuzzComputationTask/iIlIlllllill",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        }
+      ]
+    },
+    {
+      "name": "codes/som/oof4j/fizzbuzz/enterprise/computation/unit/FizzBuzzComputationUnit",
+      "has_vm_payload": true,
+      "has_load_vm_clinit": true,
+      "dispatch_sites": [
+        {
+          "owner": "codes/som/oof4j/fizzbuzz/enterprise/computation/unit/FizzBuzzComputationUnit",
+          "stub_method": "<init>",
+          "stub_descriptor": "(I)V",
+          "key": "codes.som.oof4j.fizzbuzz.enterprise.computation.unit.FizzBuzzComputationUnit/IliIlllilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "codes/som/oof4j/fizzbuzz/enterprise/computation/unit/FizzBuzzComputationUnit",
+          "stub_method": "calculate",
+          "stub_descriptor": "()Lcodes/som/oof4j/fizzbuzz/enterprise/results/FizzBuzzResult;",
+          "key": "codes.som.oof4j.fizzbuzz.enterprise.computation.unit.FizzBuzzComputationUnit/liiiIIllIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        }
+      ]
+    },
+    {
+      "name": "codes/som/oof4j/fizzbuzz/enterprise/computation/unit/FizzBuzzComputationUnitLookupTableEntry",
+      "has_vm_payload": true,
+      "has_load_vm_clinit": true,
+      "dispatch_sites": [
+        {
+          "owner": "codes/som/oof4j/fizzbuzz/enterprise/computation/unit/FizzBuzzComputationUnitLookupTableEntry",
+          "stub_method": "values",
+          "stub_descriptor": "()[Lcodes/som/oof4j/fizzbuzz/enterprise/computation/unit/FizzBuzzComputationUnitLookupTableEntry;",
+          "key": "codes.som.oof4j.fizzbuzz.enterprise.computation.unit.FizzBuzzComputationUnitLookupTableEntry/IliIlllilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "codes/som/oof4j/fizzbuzz/enterprise/computation/unit/FizzBuzzComputationUnitLookupTableEntry",
+          "stub_method": "valueOf",
+          "stub_descriptor": "(Ljava/lang/String;)Lcodes/som/oof4j/fizzbuzz/enterprise/computation/unit/FizzBuzzComputationUnitLookupTableEntry;",
+          "key": "codes.som.oof4j.fizzbuzz.enterprise.computation.unit.FizzBuzzComputationUnitLookupTableEntry/liiiIIllIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "codes/som/oof4j/fizzbuzz/enterprise/computation/unit/FizzBuzzComputationUnitLookupTableEntry",
+          "stub_method": "<init>",
+          "stub_descriptor": "(Ljava/lang/String;ILjava/lang/String;)V",
+          "key": "codes.som.oof4j.fizzbuzz.enterprise.computation.unit.FizzBuzzComputationUnitLookupTableEntry/iIlIlllllill",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "codes/som/oof4j/fizzbuzz/enterprise/computation/unit/FizzBuzzComputationUnitLookupTableEntry",
+          "stub_method": "toString",
+          "stub_descriptor": "()Ljava/lang/String;",
+          "key": "codes.som.oof4j.fizzbuzz.enterprise.computation.unit.FizzBuzzComputationUnitLookupTableEntry/IilliliilIIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "codes/som/oof4j/fizzbuzz/enterprise/computation/unit/FizzBuzzComputationUnitLookupTableEntry",
+          "stub_method": "<clinit>",
+          "stub_descriptor": "()V",
+          "key": "codes.som.oof4j.fizzbuzz.enterprise.computation.unit.FizzBuzzComputationUnitLookupTableEntry/lIiiIiIlilli",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        }
+      ]
+    },
+    {
+      "name": "codes/som/oof4j/fizzbuzz/enterprise/computation/unit/FizzBuzzRuleApplicator",
+      "has_vm_payload": true,
+      "has_load_vm_clinit": true,
+      "dispatch_sites": [
+        {
+          "owner": "codes/som/oof4j/fizzbuzz/enterprise/computation/unit/FizzBuzzRuleApplicator",
+          "stub_method": "<init>",
+          "stub_descriptor": "()V",
+          "key": "codes.som.oof4j.fizzbuzz.enterprise.computation.unit.FizzBuzzRuleApplicator/IliIlllilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "codes/som/oof4j/fizzbuzz/enterprise/computation/unit/FizzBuzzRuleApplicator",
+          "stub_method": "applyAllRules",
+          "stub_descriptor": "(ILcodes/som/oof4j/fizzbuzz/enterprise/computation/unit/Flags;)V",
+          "key": "codes.som.oof4j.fizzbuzz.enterprise.computation.unit.FizzBuzzRuleApplicator/liiiIIllIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        }
+      ]
+    },
+    {
+      "name": "codes/som/oof4j/fizzbuzz/enterprise/computation/unit/Flags",
+      "has_vm_payload": true,
+      "has_load_vm_clinit": true,
+      "dispatch_sites": [
+        {
+          "owner": "codes/som/oof4j/fizzbuzz/enterprise/computation/unit/Flags",
+          "stub_method": "<init>",
+          "stub_descriptor": "()V",
+          "key": "codes.som.oof4j.fizzbuzz.enterprise.computation.unit.Flags/IliIlllilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "codes/som/oof4j/fizzbuzz/enterprise/computation/unit/Flags",
+          "stub_method": "setValue",
+          "stub_descriptor": "(I)V",
+          "key": "codes.som.oof4j.fizzbuzz.enterprise.computation.unit.Flags/liiiIIllIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "codes/som/oof4j/fizzbuzz/enterprise/computation/unit/Flags",
+          "stub_method": "getValue",
+          "stub_descriptor": "()I",
+          "key": "codes.som.oof4j.fizzbuzz.enterprise.computation.unit.Flags/iIlIlllllill",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        }
+      ]
+    },
+    {
+      "name": "codes/som/oof4j/fizzbuzz/enterprise/results/FizzBuzzResult",
+      "has_vm_payload": false,
+      "has_load_vm_clinit": false,
+      "dispatch_sites": []
+    },
+    {
+      "name": "codes/som/oof4j/fizzbuzz/enterprise/results/FizzBuzzResultPublisher",
+      "has_vm_payload": false,
+      "has_load_vm_clinit": false,
+      "dispatch_sites": []
+    },
+    {
+      "name": "codes/som/oof4j/fizzbuzz/enterprise/results/FizzBuzzResultSubscriber",
+      "has_vm_payload": false,
+      "has_load_vm_clinit": false,
+      "dispatch_sites": []
+    },
+    {
+      "name": "codes/som/oof4j/fizzbuzz/enterprise/results/internal/AbstractFizzBuzzResultPublisherImpl",
+      "has_vm_payload": true,
+      "has_load_vm_clinit": true,
+      "dispatch_sites": [
+        {
+          "owner": "codes/som/oof4j/fizzbuzz/enterprise/results/internal/AbstractFizzBuzzResultPublisherImpl",
+          "stub_method": "<init>",
+          "stub_descriptor": "()V",
+          "key": "codes.som.oof4j.fizzbuzz.enterprise.results.internal.AbstractFizzBuzzResultPublisherImpl/IliIlllilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "codes/som/oof4j/fizzbuzz/enterprise/results/internal/AbstractFizzBuzzResultPublisherImpl",
+          "stub_method": "registerSubscriber",
+          "stub_descriptor": "(Lcodes/som/oof4j/fizzbuzz/enterprise/results/FizzBuzzResultSubscriber;)V",
+          "key": "codes.som.oof4j.fizzbuzz.enterprise.results.internal.AbstractFizzBuzzResultPublisherImpl/liiiIIllIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "codes/som/oof4j/fizzbuzz/enterprise/results/internal/AbstractFizzBuzzResultPublisherImpl",
+          "stub_method": "unregisterSubscriber",
+          "stub_descriptor": "(Lcodes/som/oof4j/fizzbuzz/enterprise/results/FizzBuzzResultSubscriber;)V",
+          "key": "codes.som.oof4j.fizzbuzz.enterprise.results.internal.AbstractFizzBuzzResultPublisherImpl/iIlIlllllill",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "codes/som/oof4j/fizzbuzz/enterprise/results/internal/AbstractFizzBuzzResultPublisherImpl",
+          "stub_method": "publishResult",
+          "stub_descriptor": "(Lcodes/som/oof4j/fizzbuzz/enterprise/results/FizzBuzzResult;)V",
+          "key": "codes.som.oof4j.fizzbuzz.enterprise.results.internal.AbstractFizzBuzzResultPublisherImpl/IilliliilIIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        }
+      ]
+    },
+    {
+      "name": "codes/som/oof4j/fizzbuzz/enterprise/results/internal/FizzBuzzResultImpl",
+      "has_vm_payload": true,
+      "has_load_vm_clinit": true,
+      "dispatch_sites": [
+        {
+          "owner": "codes/som/oof4j/fizzbuzz/enterprise/results/internal/FizzBuzzResultImpl",
+          "stub_method": "<init>",
+          "stub_descriptor": "(ILjava/lang/String;)V",
+          "key": "codes.som.oof4j.fizzbuzz.enterprise.results.internal.FizzBuzzResultImpl/IliIlllilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "codes/som/oof4j/fizzbuzz/enterprise/results/internal/FizzBuzzResultImpl",
+          "stub_method": "getNumber",
+          "stub_descriptor": "()I",
+          "key": "codes.som.oof4j.fizzbuzz.enterprise.results.internal.FizzBuzzResultImpl/liiiIIllIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "codes/som/oof4j/fizzbuzz/enterprise/results/internal/FizzBuzzResultImpl",
+          "stub_method": "getAsString",
+          "stub_descriptor": "()Ljava/lang/String;",
+          "key": "codes.som.oof4j.fizzbuzz.enterprise.results.internal.FizzBuzzResultImpl/iIlIlllllill",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        }
+      ]
+    },
+    {
+      "name": "dev/mdma/qprotect/runtime/VM",
+      "has_vm_payload": false,
+      "has_load_vm_clinit": false,
+      "dispatch_sites": []
+    },
+    {
+      "name": "dev/sim0n/app/Application",
+      "has_vm_payload": true,
+      "has_load_vm_clinit": true,
+      "dispatch_sites": [
+        {
+          "owner": "dev/sim0n/app/Application",
+          "stub_method": "<init>",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.app.Application/IliIlllilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/Application",
+          "stub_method": "run",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.app.Application/liiiIIllIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/Application",
+          "stub_method": "fibRecursion",
+          "stub_descriptor": "(I)I",
+          "key": "dev.sim0n.app.Application/iIlIlllllill",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        }
+      ]
+    },
+    {
+      "name": "dev/sim0n/app/Main",
+      "has_vm_payload": true,
+      "has_load_vm_clinit": true,
+      "dispatch_sites": [
+        {
+          "owner": "dev/sim0n/app/Main",
+          "stub_method": "<init>",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.app.Main/IliIlllilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/Main",
+          "stub_method": "main",
+          "stub_descriptor": "([Ljava/lang/String;)V",
+          "key": "dev.sim0n.app.Main/liiiIIllIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        }
+      ]
+    },
+    {
+      "name": "dev/sim0n/app/test/Test",
+      "has_vm_payload": false,
+      "has_load_vm_clinit": false,
+      "dispatch_sites": []
+    },
+    {
+      "name": "dev/sim0n/app/test/TestRepository",
+      "has_vm_payload": true,
+      "has_load_vm_clinit": true,
+      "dispatch_sites": [
+        {
+          "owner": "dev/sim0n/app/test/TestRepository",
+          "stub_method": "<init>",
+          "stub_descriptor": "(Ljava/lang/Runnable;)V",
+          "key": "dev.sim0n.app.test.TestRepository/IliIlllilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/TestRepository",
+          "stub_method": "run",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.app.test.TestRepository/liiiIIllIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        }
+      ]
+    },
+    {
+      "name": "dev/sim0n/app/test/factory/PartitioningTestRepositoryFactory",
+      "has_vm_payload": true,
+      "has_load_vm_clinit": true,
+      "dispatch_sites": [
+        {
+          "owner": "dev/sim0n/app/test/factory/PartitioningTestRepositoryFactory",
+          "stub_method": "<init>",
+          "stub_descriptor": "(Ljava/util/function/Function;)V",
+          "key": "dev.sim0n.app.test.factory.PartitioningTestRepositoryFactory/IliIlllilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/factory/PartitioningTestRepositoryFactory",
+          "stub_method": "build",
+          "stub_descriptor": "()Ldev/sim0n/app/test/TestRepository;",
+          "key": "dev.sim0n.app.test.factory.PartitioningTestRepositoryFactory/liiiIIllIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/factory/PartitioningTestRepositoryFactory",
+          "stub_method": "lambda$build$0",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.app.test.factory.PartitioningTestRepositoryFactory/iIlIlllllill",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        }
+      ]
+    },
+    {
+      "name": "dev/sim0n/app/test/factory/SimpleTestRepositoryFactory",
+      "has_vm_payload": true,
+      "has_load_vm_clinit": true,
+      "dispatch_sites": [
+        {
+          "owner": "dev/sim0n/app/test/factory/SimpleTestRepositoryFactory",
+          "stub_method": "values",
+          "stub_descriptor": "()[Ldev/sim0n/app/test/factory/SimpleTestRepositoryFactory;",
+          "key": "dev.sim0n.app.test.factory.SimpleTestRepositoryFactory/IliIlllilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/factory/SimpleTestRepositoryFactory",
+          "stub_method": "valueOf",
+          "stub_descriptor": "(Ljava/lang/String;)Ldev/sim0n/app/test/factory/SimpleTestRepositoryFactory;",
+          "key": "dev.sim0n.app.test.factory.SimpleTestRepositoryFactory/liiiIIllIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/factory/SimpleTestRepositoryFactory",
+          "stub_method": "<init>",
+          "stub_descriptor": "(Ljava/lang/String;I)V",
+          "key": "dev.sim0n.app.test.factory.SimpleTestRepositoryFactory/iIlIlllllill",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/factory/SimpleTestRepositoryFactory",
+          "stub_method": "build",
+          "stub_descriptor": "()Ldev/sim0n/app/test/TestRepository;",
+          "key": "dev.sim0n.app.test.factory.SimpleTestRepositoryFactory/IilliliilIIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/factory/SimpleTestRepositoryFactory",
+          "stub_method": "<clinit>",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.app.test.factory.SimpleTestRepositoryFactory/lIiiIiIlilli",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        }
+      ]
+    },
+    {
+      "name": "dev/sim0n/app/test/factory/TestRepositoryFactory",
+      "has_vm_payload": false,
+      "has_load_vm_clinit": false,
+      "dispatch_sites": []
+    },
+    {
+      "name": "dev/sim0n/app/test/impl/annotation/AnnotationTest",
+      "has_vm_payload": true,
+      "has_load_vm_clinit": true,
+      "dispatch_sites": [
+        {
+          "owner": "dev/sim0n/app/test/impl/annotation/AnnotationTest",
+          "stub_method": "<init>",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.app.test.impl.annotation.AnnotationTest/IliIlllilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/annotation/AnnotationTest",
+          "stub_method": "run",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.app.test.impl.annotation.AnnotationTest/liiiIIllIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        }
+      ]
+    },
+    {
+      "name": "dev/sim0n/app/test/impl/annotation/TestAnnotation",
+      "has_vm_payload": false,
+      "has_load_vm_clinit": false,
+      "dispatch_sites": []
+    },
+    {
+      "name": "dev/sim0n/app/test/impl/crypttest/Blowfish",
+      "has_vm_payload": true,
+      "has_load_vm_clinit": true,
+      "dispatch_sites": [
+        {
+          "owner": "dev/sim0n/app/test/impl/crypttest/Blowfish",
+          "stub_method": "<init>",
+          "stub_descriptor": "(Ljava/lang/String;)V",
+          "key": "dev.sim0n.app.test.impl.crypttest.Blowfish/IliIlllilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/crypttest/Blowfish",
+          "stub_method": "encryptString",
+          "stub_descriptor": "(Ljava/lang/String;)Ljava/lang/String;",
+          "key": "dev.sim0n.app.test.impl.crypttest.Blowfish/liiiIIllIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/crypttest/Blowfish",
+          "stub_method": "encStr",
+          "stub_descriptor": "(Ljava/lang/String;J)Ljava/lang/String;",
+          "key": "dev.sim0n.app.test.impl.crypttest.Blowfish/iIlIlllllill",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/crypttest/Blowfish",
+          "stub_method": "decryptString",
+          "stub_descriptor": "(Ljava/lang/String;)Ljava/lang/String;",
+          "key": "dev.sim0n.app.test.impl.crypttest.Blowfish/IilliliilIIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/crypttest/Blowfish",
+          "stub_method": "destroy",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.app.test.impl.crypttest.Blowfish/lIiiIiIlilli",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/crypttest/Blowfish",
+          "stub_method": "byteArrayToLong",
+          "stub_descriptor": "([BI)J",
+          "key": "dev.sim0n.app.test.impl.crypttest.Blowfish/iliIiiliiiii",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/crypttest/Blowfish",
+          "stub_method": "longToByteArray",
+          "stub_descriptor": "(J[BI)V",
+          "key": "dev.sim0n.app.test.impl.crypttest.Blowfish/IIIllIIliIIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/crypttest/Blowfish",
+          "stub_method": "intArrayToLong",
+          "stub_descriptor": "([II)J",
+          "key": "dev.sim0n.app.test.impl.crypttest.Blowfish/IlIlllIlilIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/crypttest/Blowfish",
+          "stub_method": "longToIntArray",
+          "stub_descriptor": "(J[II)V",
+          "key": "dev.sim0n.app.test.impl.crypttest.Blowfish/IiIlliIliiIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/crypttest/Blowfish",
+          "stub_method": "makeLong",
+          "stub_descriptor": "(II)J",
+          "key": "dev.sim0n.app.test.impl.crypttest.Blowfish/IIlllIlliIll",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/crypttest/Blowfish",
+          "stub_method": "longLo32",
+          "stub_descriptor": "(J)I",
+          "key": "dev.sim0n.app.test.impl.crypttest.Blowfish/Illlllllilll",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/crypttest/Blowfish",
+          "stub_method": "longHi32",
+          "stub_descriptor": "(J)I",
+          "key": "dev.sim0n.app.test.impl.crypttest.Blowfish/Iilllilliill",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/crypttest/Blowfish",
+          "stub_method": "bytesToBinHex",
+          "stub_descriptor": "([BII)Ljava/lang/String;",
+          "key": "dev.sim0n.app.test.impl.crypttest.Blowfish/IIillIiliIil",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/crypttest/Blowfish",
+          "stub_method": "binHexToBytes",
+          "stub_descriptor": "(Ljava/lang/String;[BIII)I",
+          "key": "dev.sim0n.app.test.impl.crypttest.Blowfish/Ililllililil",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/crypttest/Blowfish",
+          "stub_method": "byteArrayToUNCString",
+          "stub_descriptor": "([BII)Ljava/lang/String;",
+          "key": "dev.sim0n.app.test.impl.crypttest.Blowfish/Iiilliiliiil",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/crypttest/Blowfish",
+          "stub_method": "access$000",
+          "stub_descriptor": "(J)I",
+          "key": "dev.sim0n.app.test.impl.crypttest.Blowfish/IIIilIIiiIIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/crypttest/Blowfish",
+          "stub_method": "access$100",
+          "stub_descriptor": "(J)I",
+          "key": "dev.sim0n.app.test.impl.crypttest.Blowfish/IlIillIiilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/crypttest/Blowfish",
+          "stub_method": "access$200",
+          "stub_descriptor": "(II)J",
+          "key": "dev.sim0n.app.test.impl.crypttest.Blowfish/IiIiliIiiiIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/crypttest/Blowfish",
+          "stub_method": "access$300",
+          "stub_descriptor": "([BI)J",
+          "key": "dev.sim0n.app.test.impl.crypttest.Blowfish/IIlilIliiIli",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/crypttest/Blowfish",
+          "stub_method": "access$400",
+          "stub_descriptor": "(J[BI)V",
+          "key": "dev.sim0n.app.test.impl.crypttest.Blowfish/Illillliilli",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/crypttest/Blowfish",
+          "stub_method": "access$500",
+          "stub_descriptor": "([II)J",
+          "key": "dev.sim0n.app.test.impl.crypttest.Blowfish/Iilililiiili",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/crypttest/Blowfish",
+          "stub_method": "access$600",
+          "stub_descriptor": "(J[II)V",
+          "key": "dev.sim0n.app.test.impl.crypttest.Blowfish/IIiilIiiiIii",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/crypttest/Blowfish",
+          "stub_method": "<clinit>",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.app.test.impl.crypttest.Blowfish/Iliilliiilii",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        }
+      ]
+    },
+    {
+      "name": "dev/sim0n/app/test/impl/crypttest/Blowfish$BlowfishCBC",
+      "has_vm_payload": true,
+      "has_load_vm_clinit": true,
+      "dispatch_sites": [
+        {
+          "owner": "dev/sim0n/app/test/impl/crypttest/Blowfish$BlowfishCBC",
+          "stub_method": "getCBCIV",
+          "stub_descriptor": "()J",
+          "key": "dev.sim0n.app.test.impl.crypttest.Blowfish$BlowfishCBC/IliIlllilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/crypttest/Blowfish$BlowfishCBC",
+          "stub_method": "getCBCIV",
+          "stub_descriptor": "([B)V",
+          "key": "dev.sim0n.app.test.impl.crypttest.Blowfish$BlowfishCBC/liiiIIllIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/crypttest/Blowfish$BlowfishCBC",
+          "stub_method": "setCBCIV",
+          "stub_descriptor": "(J)V",
+          "key": "dev.sim0n.app.test.impl.crypttest.Blowfish$BlowfishCBC/iIlIlllllill",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/crypttest/Blowfish$BlowfishCBC",
+          "stub_method": "setCBCIV",
+          "stub_descriptor": "([B)V",
+          "key": "dev.sim0n.app.test.impl.crypttest.Blowfish$BlowfishCBC/IilliliilIIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/crypttest/Blowfish$BlowfishCBC",
+          "stub_method": "<init>",
+          "stub_descriptor": "([B)V",
+          "key": "dev.sim0n.app.test.impl.crypttest.Blowfish$BlowfishCBC/lIiiIiIlilli",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/crypttest/Blowfish$BlowfishCBC",
+          "stub_method": "<init>",
+          "stub_descriptor": "([BJ)V",
+          "key": "dev.sim0n.app.test.impl.crypttest.Blowfish$BlowfishCBC/iliIiiliiiii",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/crypttest/Blowfish$BlowfishCBC",
+          "stub_method": "<init>",
+          "stub_descriptor": "([B[B)V",
+          "key": "dev.sim0n.app.test.impl.crypttest.Blowfish$BlowfishCBC/IIIllIIliIIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/crypttest/Blowfish$BlowfishCBC",
+          "stub_method": "cleanUp",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.app.test.impl.crypttest.Blowfish$BlowfishCBC/IlIlllIlilIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/crypttest/Blowfish$BlowfishCBC",
+          "stub_method": "encryptBlockCBC",
+          "stub_descriptor": "(J)J",
+          "key": "dev.sim0n.app.test.impl.crypttest.Blowfish$BlowfishCBC/IiIlliIliiIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/crypttest/Blowfish$BlowfishCBC",
+          "stub_method": "decryptBlockCBC",
+          "stub_descriptor": "(J)J",
+          "key": "dev.sim0n.app.test.impl.crypttest.Blowfish$BlowfishCBC/IIlllIlliIll",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/crypttest/Blowfish$BlowfishCBC",
+          "stub_method": "encrypt",
+          "stub_descriptor": "([B[B)V",
+          "key": "dev.sim0n.app.test.impl.crypttest.Blowfish$BlowfishCBC/Illlllllilll",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/crypttest/Blowfish$BlowfishCBC",
+          "stub_method": "encrypt",
+          "stub_descriptor": "([B)V",
+          "key": "dev.sim0n.app.test.impl.crypttest.Blowfish$BlowfishCBC/Iilllilliill",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/crypttest/Blowfish$BlowfishCBC",
+          "stub_method": "encrypt",
+          "stub_descriptor": "([I[I)V",
+          "key": "dev.sim0n.app.test.impl.crypttest.Blowfish$BlowfishCBC/IIillIiliIil",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/crypttest/Blowfish$BlowfishCBC",
+          "stub_method": "encrypt",
+          "stub_descriptor": "([I)V",
+          "key": "dev.sim0n.app.test.impl.crypttest.Blowfish$BlowfishCBC/Ililllililil",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/crypttest/Blowfish$BlowfishCBC",
+          "stub_method": "encrypt",
+          "stub_descriptor": "([J[J)V",
+          "key": "dev.sim0n.app.test.impl.crypttest.Blowfish$BlowfishCBC/Iiilliiliiil",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/crypttest/Blowfish$BlowfishCBC",
+          "stub_method": "encrypt",
+          "stub_descriptor": "([J)V",
+          "key": "dev.sim0n.app.test.impl.crypttest.Blowfish$BlowfishCBC/IIIilIIiiIIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/crypttest/Blowfish$BlowfishCBC",
+          "stub_method": "decrypt",
+          "stub_descriptor": "([B[B)V",
+          "key": "dev.sim0n.app.test.impl.crypttest.Blowfish$BlowfishCBC/IlIillIiilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/crypttest/Blowfish$BlowfishCBC",
+          "stub_method": "decrypt",
+          "stub_descriptor": "([B)V",
+          "key": "dev.sim0n.app.test.impl.crypttest.Blowfish$BlowfishCBC/IiIiliIiiiIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/crypttest/Blowfish$BlowfishCBC",
+          "stub_method": "decrypt",
+          "stub_descriptor": "([I[I)V",
+          "key": "dev.sim0n.app.test.impl.crypttest.Blowfish$BlowfishCBC/IIlilIliiIli",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/crypttest/Blowfish$BlowfishCBC",
+          "stub_method": "decrypt",
+          "stub_descriptor": "([I)V",
+          "key": "dev.sim0n.app.test.impl.crypttest.Blowfish$BlowfishCBC/Illillliilli",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/crypttest/Blowfish$BlowfishCBC",
+          "stub_method": "decrypt",
+          "stub_descriptor": "([J[J)V",
+          "key": "dev.sim0n.app.test.impl.crypttest.Blowfish$BlowfishCBC/Iilililiiili",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/crypttest/Blowfish$BlowfishCBC",
+          "stub_method": "decrypt",
+          "stub_descriptor": "([J)V",
+          "key": "dev.sim0n.app.test.impl.crypttest.Blowfish$BlowfishCBC/IIiilIiiiIii",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        }
+      ]
+    },
+    {
+      "name": "dev/sim0n/app/test/impl/crypttest/Blowfish$BlowfishECB",
+      "has_vm_payload": true,
+      "has_load_vm_clinit": true,
+      "dispatch_sites": [
+        {
+          "owner": "dev/sim0n/app/test/impl/crypttest/Blowfish$BlowfishECB",
+          "stub_method": "<init>",
+          "stub_descriptor": "([B)V",
+          "key": "dev.sim0n.app.test.impl.crypttest.Blowfish$BlowfishECB/IliIlllilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/crypttest/Blowfish$BlowfishECB",
+          "stub_method": "cleanUp",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.app.test.impl.crypttest.Blowfish$BlowfishECB/liiiIIllIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/crypttest/Blowfish$BlowfishECB",
+          "stub_method": "selfTest",
+          "stub_descriptor": "()Z",
+          "key": "dev.sim0n.app.test.impl.crypttest.Blowfish$BlowfishECB/iIlIlllllill",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/crypttest/Blowfish$BlowfishECB",
+          "stub_method": "encryptBlock",
+          "stub_descriptor": "(J)J",
+          "key": "dev.sim0n.app.test.impl.crypttest.Blowfish$BlowfishECB/IilliliilIIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/crypttest/Blowfish$BlowfishECB",
+          "stub_method": "decryptBlock",
+          "stub_descriptor": "(J)J",
+          "key": "dev.sim0n.app.test.impl.crypttest.Blowfish$BlowfishECB/lIiiIiIlilli",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/crypttest/Blowfish$BlowfishECB",
+          "stub_method": "encrypt",
+          "stub_descriptor": "([B[B)V",
+          "key": "dev.sim0n.app.test.impl.crypttest.Blowfish$BlowfishECB/iliIiiliiiii",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/crypttest/Blowfish$BlowfishECB",
+          "stub_method": "encrypt",
+          "stub_descriptor": "([B)V",
+          "key": "dev.sim0n.app.test.impl.crypttest.Blowfish$BlowfishECB/IIIllIIliIIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/crypttest/Blowfish$BlowfishECB",
+          "stub_method": "encrypt",
+          "stub_descriptor": "([I[I)V",
+          "key": "dev.sim0n.app.test.impl.crypttest.Blowfish$BlowfishECB/IlIlllIlilIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/crypttest/Blowfish$BlowfishECB",
+          "stub_method": "encrypt",
+          "stub_descriptor": "([I)V",
+          "key": "dev.sim0n.app.test.impl.crypttest.Blowfish$BlowfishECB/IiIlliIliiIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/crypttest/Blowfish$BlowfishECB",
+          "stub_method": "encrypt",
+          "stub_descriptor": "([J[J)V",
+          "key": "dev.sim0n.app.test.impl.crypttest.Blowfish$BlowfishECB/IIlllIlliIll",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/crypttest/Blowfish$BlowfishECB",
+          "stub_method": "encrypt",
+          "stub_descriptor": "([J)V",
+          "key": "dev.sim0n.app.test.impl.crypttest.Blowfish$BlowfishECB/Illlllllilll",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/crypttest/Blowfish$BlowfishECB",
+          "stub_method": "decrypt",
+          "stub_descriptor": "([B[B)V",
+          "key": "dev.sim0n.app.test.impl.crypttest.Blowfish$BlowfishECB/Iilllilliill",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/crypttest/Blowfish$BlowfishECB",
+          "stub_method": "decrypt",
+          "stub_descriptor": "([B)V",
+          "key": "dev.sim0n.app.test.impl.crypttest.Blowfish$BlowfishECB/IIillIiliIil",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/crypttest/Blowfish$BlowfishECB",
+          "stub_method": "decrypt",
+          "stub_descriptor": "([I[I)V",
+          "key": "dev.sim0n.app.test.impl.crypttest.Blowfish$BlowfishECB/Ililllililil",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/crypttest/Blowfish$BlowfishECB",
+          "stub_method": "decrypt",
+          "stub_descriptor": "([I)V",
+          "key": "dev.sim0n.app.test.impl.crypttest.Blowfish$BlowfishECB/Iiilliiliiil",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/crypttest/Blowfish$BlowfishECB",
+          "stub_method": "decrypt",
+          "stub_descriptor": "([J[J)V",
+          "key": "dev.sim0n.app.test.impl.crypttest.Blowfish$BlowfishECB/IIIilIIiiIIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/crypttest/Blowfish$BlowfishECB",
+          "stub_method": "decrypt",
+          "stub_descriptor": "([J)V",
+          "key": "dev.sim0n.app.test.impl.crypttest.Blowfish$BlowfishECB/IlIillIiilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/crypttest/Blowfish$BlowfishECB",
+          "stub_method": "<clinit>",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.app.test.impl.crypttest.Blowfish$BlowfishECB/IiIiliIiiiIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        }
+      ]
+    },
+    {
+      "name": "dev/sim0n/app/test/impl/crypttest/BlowfishTest",
+      "has_vm_payload": true,
+      "has_load_vm_clinit": true,
+      "dispatch_sites": [
+        {
+          "owner": "dev/sim0n/app/test/impl/crypttest/BlowfishTest",
+          "stub_method": "<init>",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.app.test.impl.crypttest.BlowfishTest/IliIlllilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/crypttest/BlowfishTest",
+          "stub_method": "run",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.app.test.impl.crypttest.BlowfishTest/liiiIIllIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        }
+      ]
+    },
+    {
+      "name": "dev/sim0n/app/test/impl/enumtest/EnumConstant",
+      "has_vm_payload": true,
+      "has_load_vm_clinit": true,
+      "dispatch_sites": [
+        {
+          "owner": "dev/sim0n/app/test/impl/enumtest/EnumConstant",
+          "stub_method": "values",
+          "stub_descriptor": "()[Ldev/sim0n/app/test/impl/enumtest/EnumConstant;",
+          "key": "dev.sim0n.app.test.impl.enumtest.EnumConstant/IliIlllilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/enumtest/EnumConstant",
+          "stub_method": "valueOf",
+          "stub_descriptor": "(Ljava/lang/String;)Ldev/sim0n/app/test/impl/enumtest/EnumConstant;",
+          "key": "dev.sim0n.app.test.impl.enumtest.EnumConstant/liiiIIllIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/enumtest/EnumConstant",
+          "stub_method": "<init>",
+          "stub_descriptor": "(Ljava/lang/String;I)V",
+          "key": "dev.sim0n.app.test.impl.enumtest.EnumConstant/iIlIlllllill",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/enumtest/EnumConstant",
+          "stub_method": "<clinit>",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.app.test.impl.enumtest.EnumConstant/IilliliilIIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        }
+      ]
+    },
+    {
+      "name": "dev/sim0n/app/test/impl/enumtest/EnumConstantsTest",
+      "has_vm_payload": true,
+      "has_load_vm_clinit": true,
+      "dispatch_sites": [
+        {
+          "owner": "dev/sim0n/app/test/impl/enumtest/EnumConstantsTest",
+          "stub_method": "<init>",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.app.test.impl.enumtest.EnumConstantsTest/IliIlllilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/enumtest/EnumConstantsTest",
+          "stub_method": "run",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.app.test.impl.enumtest.EnumConstantsTest/liiiIIllIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        }
+      ]
+    },
+    {
+      "name": "dev/sim0n/app/test/impl/evaluation/Evaluation",
+      "has_vm_payload": true,
+      "has_load_vm_clinit": true,
+      "dispatch_sites": [
+        {
+          "owner": "dev/sim0n/app/test/impl/evaluation/Evaluation",
+          "stub_method": "getFirst",
+          "stub_descriptor": "()Ljava/lang/Number;",
+          "key": "dev.sim0n.app.test.impl.evaluation.Evaluation/IliIlllilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/evaluation/Evaluation",
+          "stub_method": "getSecond",
+          "stub_descriptor": "()Ljava/lang/Number;",
+          "key": "dev.sim0n.app.test.impl.evaluation.Evaluation/liiiIIllIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/evaluation/Evaluation",
+          "stub_method": "getEvaluator",
+          "stub_descriptor": "()Ljava/util/function/Consumer;",
+          "key": "dev.sim0n.app.test.impl.evaluation.Evaluation/iIlIlllllill",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/evaluation/Evaluation",
+          "stub_method": "<init>",
+          "stub_descriptor": "(Ljava/lang/Number;Ljava/lang/Number;Ljava/util/function/Consumer;)V",
+          "key": "dev.sim0n.app.test.impl.evaluation.Evaluation/IilliliilIIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        }
+      ]
+    },
+    {
+      "name": "dev/sim0n/app/test/impl/evaluation/EvaluationTest",
+      "has_vm_payload": true,
+      "has_load_vm_clinit": true,
+      "dispatch_sites": [
+        {
+          "owner": "dev/sim0n/app/test/impl/evaluation/EvaluationTest",
+          "stub_method": "<init>",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.app.test.impl.evaluation.EvaluationTest/IliIlllilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/evaluation/EvaluationTest",
+          "stub_method": "run",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.app.test.impl.evaluation.EvaluationTest/liiiIIllIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/evaluation/EvaluationTest",
+          "stub_method": "lambda$run$4",
+          "stub_descriptor": "(Ljava/util/function/Supplier;Ldev/sim0n/app/test/impl/evaluation/Evaluation;)V",
+          "key": "dev.sim0n.app.test.impl.evaluation.EvaluationTest/iIlIlllllill",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/evaluation/EvaluationTest",
+          "stub_method": "lambda$run$3",
+          "stub_descriptor": "(Ljava/util/function/Supplier;)Ldev/sim0n/app/test/impl/evaluation/Evaluation;",
+          "key": "dev.sim0n.app.test.impl.evaluation.EvaluationTest/IilliliilIIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/evaluation/EvaluationTest",
+          "stub_method": "lambda$null$2",
+          "stub_descriptor": "(Ljava/util/function/Supplier;Ljava/lang/Integer;)V",
+          "key": "dev.sim0n.app.test.impl.evaluation.EvaluationTest/lIiiIiIlilli",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/evaluation/EvaluationTest",
+          "stub_method": "lambda$run$1",
+          "stub_descriptor": "()Ljava/lang/Integer;",
+          "key": "dev.sim0n.app.test.impl.evaluation.EvaluationTest/iliIiiliiiii",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/evaluation/EvaluationTest",
+          "stub_method": "lambda$run$0",
+          "stub_descriptor": "()Ljava/lang/Integer;",
+          "key": "dev.sim0n.app.test.impl.evaluation.EvaluationTest/IIIllIIliIIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/evaluation/EvaluationTest",
+          "stub_method": "<clinit>",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.app.test.impl.evaluation.EvaluationTest/IlIlllIlilIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        }
+      ]
+    },
+    {
+      "name": "dev/sim0n/app/test/impl/evaluation/operation/IntMathOperation",
+      "has_vm_payload": true,
+      "has_load_vm_clinit": true,
+      "dispatch_sites": [
+        {
+          "owner": "dev/sim0n/app/test/impl/evaluation/operation/IntMathOperation",
+          "stub_method": "values",
+          "stub_descriptor": "()[Ldev/sim0n/app/test/impl/evaluation/operation/IntMathOperation;",
+          "key": "dev.sim0n.app.test.impl.evaluation.operation.IntMathOperation/IliIlllilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/evaluation/operation/IntMathOperation",
+          "stub_method": "valueOf",
+          "stub_descriptor": "(Ljava/lang/String;)Ldev/sim0n/app/test/impl/evaluation/operation/IntMathOperation;",
+          "key": "dev.sim0n.app.test.impl.evaluation.operation.IntMathOperation/liiiIIllIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/evaluation/operation/IntMathOperation",
+          "stub_method": "getDesc",
+          "stub_descriptor": "()Ljava/lang/String;",
+          "key": "dev.sim0n.app.test.impl.evaluation.operation.IntMathOperation/iIlIlllllill",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/evaluation/operation/IntMathOperation",
+          "stub_method": "<init>",
+          "stub_descriptor": "(Ljava/lang/String;ILjava/lang/String;)V",
+          "key": "dev.sim0n.app.test.impl.evaluation.operation.IntMathOperation/IilliliilIIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/evaluation/operation/IntMathOperation",
+          "stub_method": "<init>",
+          "stub_descriptor": "(Ljava/lang/String;ILjava/lang/String;Ldev/sim0n/app/test/impl/evaluation/operation/IntMathOperation$1;)V",
+          "key": "dev.sim0n.app.test.impl.evaluation.operation.IntMathOperation/lIiiIiIlilli",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/evaluation/operation/IntMathOperation",
+          "stub_method": "<clinit>",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.app.test.impl.evaluation.operation.IntMathOperation/iliIiiliiiii",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        }
+      ]
+    },
+    {
+      "name": "dev/sim0n/app/test/impl/evaluation/operation/IntMathOperation$1",
+      "has_vm_payload": true,
+      "has_load_vm_clinit": true,
+      "dispatch_sites": [
+        {
+          "owner": "dev/sim0n/app/test/impl/evaluation/operation/IntMathOperation$1",
+          "stub_method": "<init>",
+          "stub_descriptor": "(Ljava/lang/String;ILjava/lang/String;)V",
+          "key": "dev.sim0n.app.test.impl.evaluation.operation.IntMathOperation$1/IliIlllilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/evaluation/operation/IntMathOperation$1",
+          "stub_method": "evaluate",
+          "stub_descriptor": "(II)I",
+          "key": "dev.sim0n.app.test.impl.evaluation.operation.IntMathOperation$1/liiiIIllIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        }
+      ]
+    },
+    {
+      "name": "dev/sim0n/app/test/impl/evaluation/operation/IntMathOperation$2",
+      "has_vm_payload": true,
+      "has_load_vm_clinit": true,
+      "dispatch_sites": [
+        {
+          "owner": "dev/sim0n/app/test/impl/evaluation/operation/IntMathOperation$2",
+          "stub_method": "<init>",
+          "stub_descriptor": "(Ljava/lang/String;ILjava/lang/String;)V",
+          "key": "dev.sim0n.app.test.impl.evaluation.operation.IntMathOperation$2/IliIlllilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/evaluation/operation/IntMathOperation$2",
+          "stub_method": "evaluate",
+          "stub_descriptor": "(II)I",
+          "key": "dev.sim0n.app.test.impl.evaluation.operation.IntMathOperation$2/liiiIIllIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        }
+      ]
+    },
+    {
+      "name": "dev/sim0n/app/test/impl/evaluation/operation/IntMathOperation$3",
+      "has_vm_payload": true,
+      "has_load_vm_clinit": true,
+      "dispatch_sites": [
+        {
+          "owner": "dev/sim0n/app/test/impl/evaluation/operation/IntMathOperation$3",
+          "stub_method": "<init>",
+          "stub_descriptor": "(Ljava/lang/String;ILjava/lang/String;)V",
+          "key": "dev.sim0n.app.test.impl.evaluation.operation.IntMathOperation$3/IliIlllilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/evaluation/operation/IntMathOperation$3",
+          "stub_method": "evaluate",
+          "stub_descriptor": "(II)I",
+          "key": "dev.sim0n.app.test.impl.evaluation.operation.IntMathOperation$3/liiiIIllIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        }
+      ]
+    },
+    {
+      "name": "dev/sim0n/app/test/impl/evaluation/operation/IntMathOperation$4",
+      "has_vm_payload": true,
+      "has_load_vm_clinit": true,
+      "dispatch_sites": [
+        {
+          "owner": "dev/sim0n/app/test/impl/evaluation/operation/IntMathOperation$4",
+          "stub_method": "<init>",
+          "stub_descriptor": "(Ljava/lang/String;ILjava/lang/String;)V",
+          "key": "dev.sim0n.app.test.impl.evaluation.operation.IntMathOperation$4/IliIlllilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/evaluation/operation/IntMathOperation$4",
+          "stub_method": "evaluate",
+          "stub_descriptor": "(II)I",
+          "key": "dev.sim0n.app.test.impl.evaluation.operation.IntMathOperation$4/liiiIIllIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        }
+      ]
+    },
+    {
+      "name": "dev/sim0n/app/test/impl/evaluation/operation/IntMathOperation$5",
+      "has_vm_payload": true,
+      "has_load_vm_clinit": true,
+      "dispatch_sites": [
+        {
+          "owner": "dev/sim0n/app/test/impl/evaluation/operation/IntMathOperation$5",
+          "stub_method": "<init>",
+          "stub_descriptor": "(Ljava/lang/String;ILjava/lang/String;)V",
+          "key": "dev.sim0n.app.test.impl.evaluation.operation.IntMathOperation$5/IliIlllilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/evaluation/operation/IntMathOperation$5",
+          "stub_method": "evaluate",
+          "stub_descriptor": "(II)I",
+          "key": "dev.sim0n.app.test.impl.evaluation.operation.IntMathOperation$5/liiiIIllIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        }
+      ]
+    },
+    {
+      "name": "dev/sim0n/app/test/impl/evaluation/operation/IntMathOperation$6",
+      "has_vm_payload": true,
+      "has_load_vm_clinit": true,
+      "dispatch_sites": [
+        {
+          "owner": "dev/sim0n/app/test/impl/evaluation/operation/IntMathOperation$6",
+          "stub_method": "<init>",
+          "stub_descriptor": "(Ljava/lang/String;ILjava/lang/String;)V",
+          "key": "dev.sim0n.app.test.impl.evaluation.operation.IntMathOperation$6/IliIlllilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/evaluation/operation/IntMathOperation$6",
+          "stub_method": "evaluate",
+          "stub_descriptor": "(II)I",
+          "key": "dev.sim0n.app.test.impl.evaluation.operation.IntMathOperation$6/liiiIIllIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        }
+      ]
+    },
+    {
+      "name": "dev/sim0n/app/test/impl/fizzbuzz/FizzBuzzTest",
+      "has_vm_payload": true,
+      "has_load_vm_clinit": true,
+      "dispatch_sites": [
+        {
+          "owner": "dev/sim0n/app/test/impl/fizzbuzz/FizzBuzzTest",
+          "stub_method": "<init>",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.app.test.impl.fizzbuzz.FizzBuzzTest/IliIlllilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/fizzbuzz/FizzBuzzTest",
+          "stub_method": "run",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.app.test.impl.fizzbuzz.FizzBuzzTest/liiiIIllIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        }
+      ]
+    },
+    {
+      "name": "dev/sim0n/app/test/impl/flow/AES",
+      "has_vm_payload": true,
+      "has_load_vm_clinit": true,
+      "dispatch_sites": [
+        {
+          "owner": "dev/sim0n/app/test/impl/flow/AES",
+          "stub_method": "<init>",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.app.test.impl.flow.AES/IliIlllilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/flow/AES",
+          "stub_method": "main",
+          "stub_descriptor": "([Ljava/lang/String;)V",
+          "key": "dev.sim0n.app.test.impl.flow.AES/liiiIIllIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/flow/AES",
+          "stub_method": "getSecretEncryptionKey",
+          "stub_descriptor": "()Ljavax/crypto/SecretKey;",
+          "key": "dev.sim0n.app.test.impl.flow.AES/iIlIlllllill",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/flow/AES",
+          "stub_method": "encryptText",
+          "stub_descriptor": "(Ljava/lang/String;Ljavax/crypto/SecretKey;)[B",
+          "key": "dev.sim0n.app.test.impl.flow.AES/IilliliilIIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/flow/AES",
+          "stub_method": "decryptText",
+          "stub_descriptor": "([BLjavax/crypto/SecretKey;)Ljava/lang/String;",
+          "key": "dev.sim0n.app.test.impl.flow.AES/lIiiIiIlilli",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/flow/AES",
+          "stub_method": "bytesToHex",
+          "stub_descriptor": "([B)Ljava/lang/String;",
+          "key": "dev.sim0n.app.test.impl.flow.AES/iliIiiliiiii",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/flow/AES",
+          "stub_method": "<clinit>",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.app.test.impl.flow.AES/IIIllIIliIIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        }
+      ]
+    },
+    {
+      "name": "dev/sim0n/app/test/impl/flow/OpaqueConditionTest",
+      "has_vm_payload": true,
+      "has_load_vm_clinit": true,
+      "dispatch_sites": [
+        {
+          "owner": "dev/sim0n/app/test/impl/flow/OpaqueConditionTest",
+          "stub_method": "<init>",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.app.test.impl.flow.OpaqueConditionTest/IliIlllilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/flow/OpaqueConditionTest",
+          "stub_method": "run",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.app.test.impl.flow.OpaqueConditionTest/liiiIIllIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/flow/OpaqueConditionTest",
+          "stub_method": "self",
+          "stub_descriptor": "(I)V",
+          "key": "dev.sim0n.app.test.impl.flow.OpaqueConditionTest/iIlIlllllill",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/flow/OpaqueConditionTest",
+          "stub_method": "<clinit>",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.app.test.impl.flow.OpaqueConditionTest/IilliliilIIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        }
+      ]
+    },
+    {
+      "name": "dev/sim0n/app/test/impl/flow/WeirdLoopTest",
+      "has_vm_payload": true,
+      "has_load_vm_clinit": true,
+      "dispatch_sites": [
+        {
+          "owner": "dev/sim0n/app/test/impl/flow/WeirdLoopTest",
+          "stub_method": "<init>",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.app.test.impl.flow.WeirdLoopTest/IliIlllilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/flow/WeirdLoopTest",
+          "stub_method": "run",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.app.test.impl.flow.WeirdLoopTest/liiiIIllIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        }
+      ]
+    },
+    {
+      "name": "dev/sim0n/app/test/impl/inheritance/ClassA",
+      "has_vm_payload": false,
+      "has_load_vm_clinit": false,
+      "dispatch_sites": []
+    },
+    {
+      "name": "dev/sim0n/app/test/impl/inheritance/ClassB",
+      "has_vm_payload": true,
+      "has_load_vm_clinit": true,
+      "dispatch_sites": [
+        {
+          "owner": "dev/sim0n/app/test/impl/inheritance/ClassB",
+          "stub_method": "<init>",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.app.test.impl.inheritance.ClassB/IliIlllilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/inheritance/ClassB",
+          "stub_method": "methodA",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.app.test.impl.inheritance.ClassB/liiiIIllIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/inheritance/ClassB",
+          "stub_method": "methodB",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.app.test.impl.inheritance.ClassB/iIlIlllllill",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        }
+      ]
+    },
+    {
+      "name": "dev/sim0n/app/test/impl/inheritance/InheritanceTest",
+      "has_vm_payload": true,
+      "has_load_vm_clinit": true,
+      "dispatch_sites": [
+        {
+          "owner": "dev/sim0n/app/test/impl/inheritance/InheritanceTest",
+          "stub_method": "<init>",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.app.test.impl.inheritance.InheritanceTest/IliIlllilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/inheritance/InheritanceTest",
+          "stub_method": "run",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.app.test.impl.inheritance.InheritanceTest/liiiIIllIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        }
+      ]
+    },
+    {
+      "name": "dev/sim0n/app/test/impl/interfaceoverlap/InterfaceA",
+      "has_vm_payload": false,
+      "has_load_vm_clinit": false,
+      "dispatch_sites": []
+    },
+    {
+      "name": "dev/sim0n/app/test/impl/interfaceoverlap/InterfaceB",
+      "has_vm_payload": false,
+      "has_load_vm_clinit": false,
+      "dispatch_sites": []
+    },
+    {
+      "name": "dev/sim0n/app/test/impl/interfaceoverlap/InterfaceOverlap",
+      "has_vm_payload": true,
+      "has_load_vm_clinit": true,
+      "dispatch_sites": [
+        {
+          "owner": "dev/sim0n/app/test/impl/interfaceoverlap/InterfaceOverlap",
+          "stub_method": "<init>",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.app.test.impl.interfaceoverlap.InterfaceOverlap/IliIlllilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/interfaceoverlap/InterfaceOverlap",
+          "stub_method": "methodA",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.app.test.impl.interfaceoverlap.InterfaceOverlap/liiiIIllIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/interfaceoverlap/InterfaceOverlap",
+          "stub_method": "methodB",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.app.test.impl.interfaceoverlap.InterfaceOverlap/iIlIlllllill",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        }
+      ]
+    },
+    {
+      "name": "dev/sim0n/app/test/impl/interfaceoverlap/InterfaceOverlapTest",
+      "has_vm_payload": true,
+      "has_load_vm_clinit": true,
+      "dispatch_sites": [
+        {
+          "owner": "dev/sim0n/app/test/impl/interfaceoverlap/InterfaceOverlapTest",
+          "stub_method": "<init>",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.app.test.impl.interfaceoverlap.InterfaceOverlapTest/IliIlllilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/interfaceoverlap/InterfaceOverlapTest",
+          "stub_method": "run",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.app.test.impl.interfaceoverlap.InterfaceOverlapTest/liiiIIllIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        }
+      ]
+    },
+    {
+      "name": "dev/sim0n/app/test/impl/numbers/NumberComparisonTest",
+      "has_vm_payload": true,
+      "has_load_vm_clinit": true,
+      "dispatch_sites": [
+        {
+          "owner": "dev/sim0n/app/test/impl/numbers/NumberComparisonTest",
+          "stub_method": "<init>",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.app.test.impl.numbers.NumberComparisonTest/IliIlllilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/numbers/NumberComparisonTest",
+          "stub_method": "run",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.app.test.impl.numbers.NumberComparisonTest/liiiIIllIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        }
+      ]
+    },
+    {
+      "name": "dev/sim0n/app/test/impl/trycatch/TryCatchTest",
+      "has_vm_payload": true,
+      "has_load_vm_clinit": true,
+      "dispatch_sites": [
+        {
+          "owner": "dev/sim0n/app/test/impl/trycatch/TryCatchTest",
+          "stub_method": "<init>",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.app.test.impl.trycatch.TryCatchTest/IliIlllilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/trycatch/TryCatchTest",
+          "stub_method": "run",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.app.test.impl.trycatch.TryCatchTest/liiiIIllIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        }
+      ]
+    },
+    {
+      "name": "dev/sim0n/app/test/impl/visitor/AppVisitor",
+      "has_vm_payload": true,
+      "has_load_vm_clinit": true,
+      "dispatch_sites": [
+        {
+          "owner": "dev/sim0n/app/test/impl/visitor/AppVisitor",
+          "stub_method": "<init>",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.app.test.impl.visitor.AppVisitor/IliIlllilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/visitor/AppVisitor",
+          "stub_method": "visit",
+          "stub_descriptor": "(Ljava/io/PrintStream;)V",
+          "key": "dev.sim0n.app.test.impl.visitor.AppVisitor/liiiIIllIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        }
+      ]
+    },
+    {
+      "name": "dev/sim0n/app/test/impl/visitor/Visitable",
+      "has_vm_payload": false,
+      "has_load_vm_clinit": false,
+      "dispatch_sites": []
+    },
+    {
+      "name": "dev/sim0n/app/test/impl/visitor/VisitableApp",
+      "has_vm_payload": true,
+      "has_load_vm_clinit": true,
+      "dispatch_sites": [
+        {
+          "owner": "dev/sim0n/app/test/impl/visitor/VisitableApp",
+          "stub_method": "<init>",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.app.test.impl.visitor.VisitableApp/IliIlllilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/visitor/VisitableApp",
+          "stub_method": "accept",
+          "stub_descriptor": "(Ldev/sim0n/app/test/impl/visitor/Visitor;)V",
+          "key": "dev.sim0n.app.test.impl.visitor.VisitableApp/liiiIIllIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        }
+      ]
+    },
+    {
+      "name": "dev/sim0n/app/test/impl/visitor/Visitor",
+      "has_vm_payload": false,
+      "has_load_vm_clinit": false,
+      "dispatch_sites": []
+    },
+    {
+      "name": "dev/sim0n/app/test/impl/visitor/VisitorTest",
+      "has_vm_payload": true,
+      "has_load_vm_clinit": true,
+      "dispatch_sites": [
+        {
+          "owner": "dev/sim0n/app/test/impl/visitor/VisitorTest",
+          "stub_method": "<init>",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.app.test.impl.visitor.VisitorTest/IliIlllilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/app/test/impl/visitor/VisitorTest",
+          "stub_method": "run",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.app.test.impl.visitor.VisitorTest/liiiIIllIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        }
+      ]
+    },
+    {
+      "name": "dev/sim0n/iridium/collection/map/ClassToInstanceMapBuilder",
+      "has_vm_payload": true,
+      "has_load_vm_clinit": true,
+      "dispatch_sites": [
+        {
+          "owner": "dev/sim0n/iridium/collection/map/ClassToInstanceMapBuilder",
+          "stub_method": "<init>",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.iridium.collection.map.ClassToInstanceMapBuilder/IliIlllilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/collection/map/ClassToInstanceMapBuilder",
+          "stub_method": "put",
+          "stub_descriptor": "(Ljava/lang/Object;)Ldev/sim0n/iridium/collection/map/ClassToInstanceMapBuilder;",
+          "key": "dev.sim0n.iridium.collection.map.ClassToInstanceMapBuilder/liiiIIllIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/collection/map/ClassToInstanceMapBuilder",
+          "stub_method": "build",
+          "stub_descriptor": "()Ldev/sim0n/iridium/collection/map/ClassToInstanceMapBuilder;",
+          "key": "dev.sim0n.iridium.collection.map.ClassToInstanceMapBuilder/iIlIlllllill",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/collection/map/ClassToInstanceMapBuilder",
+          "stub_method": "getInstance",
+          "stub_descriptor": "(Ljava/lang/Class;)Ljava/lang/Object;",
+          "key": "dev.sim0n.iridium.collection.map.ClassToInstanceMapBuilder/IilliliilIIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/collection/map/ClassToInstanceMapBuilder",
+          "stub_method": "values",
+          "stub_descriptor": "()Ljava/util/Collection;",
+          "key": "dev.sim0n.iridium.collection.map.ClassToInstanceMapBuilder/lIiiIiIlilli",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/collection/map/ClassToInstanceMapBuilder",
+          "stub_method": "getMap",
+          "stub_descriptor": "()Ljava/util/Map;",
+          "key": "dev.sim0n.iridium.collection.map.ClassToInstanceMapBuilder/iliIiiliiiii",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        }
+      ]
+    },
+    {
+      "name": "dev/sim0n/iridium/function/DoubleBiFunction",
+      "has_vm_payload": false,
+      "has_load_vm_clinit": false,
+      "dispatch_sites": []
+    },
+    {
+      "name": "dev/sim0n/iridium/function/DoubleObjFunction",
+      "has_vm_payload": false,
+      "has_load_vm_clinit": false,
+      "dispatch_sites": []
+    },
+    {
+      "name": "dev/sim0n/iridium/function/FloatBiFunction",
+      "has_vm_payload": false,
+      "has_load_vm_clinit": false,
+      "dispatch_sites": []
+    },
+    {
+      "name": "dev/sim0n/iridium/function/FloatObjFunction",
+      "has_vm_payload": false,
+      "has_load_vm_clinit": false,
+      "dispatch_sites": []
+    },
+    {
+      "name": "dev/sim0n/iridium/function/IntBiFunction",
+      "has_vm_payload": false,
+      "has_load_vm_clinit": false,
+      "dispatch_sites": []
+    },
+    {
+      "name": "dev/sim0n/iridium/function/IntObjFunction",
+      "has_vm_payload": false,
+      "has_load_vm_clinit": false,
+      "dispatch_sites": []
+    },
+    {
+      "name": "dev/sim0n/iridium/function/TriFunction",
+      "has_vm_payload": false,
+      "has_load_vm_clinit": false,
+      "dispatch_sites": []
+    },
+    {
+      "name": "dev/sim0n/iridium/math/GCD",
+      "has_vm_payload": true,
+      "has_load_vm_clinit": true,
+      "dispatch_sites": [
+        {
+          "owner": "dev/sim0n/iridium/math/GCD",
+          "stub_method": "of",
+          "stub_descriptor": "(DDD)D",
+          "key": "dev.sim0n.iridium.math.GCD/IliIlllilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/math/GCD",
+          "stub_method": "<init>",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.iridium.math.GCD/liiiIIllIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        }
+      ]
+    },
+    {
+      "name": "dev/sim0n/iridium/math/helper/CommonMathFunctions",
+      "has_vm_payload": true,
+      "has_load_vm_clinit": true,
+      "dispatch_sites": [
+        {
+          "owner": "dev/sim0n/iridium/math/helper/CommonMathFunctions",
+          "stub_method": "sqrt",
+          "stub_descriptor": "(D)D",
+          "key": "dev.sim0n.iridium.math.helper.CommonMathFunctions/IliIlllilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/math/helper/CommonMathFunctions",
+          "stub_method": "square",
+          "stub_descriptor": "(D)D",
+          "key": "dev.sim0n.iridium.math.helper.CommonMathFunctions/liiiIIllIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/math/helper/CommonMathFunctions",
+          "stub_method": "cube",
+          "stub_descriptor": "(D)D",
+          "key": "dev.sim0n.iridium.math.helper.CommonMathFunctions/iIlIlllllill",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/math/helper/CommonMathFunctions",
+          "stub_method": "quartic",
+          "stub_descriptor": "(D)D",
+          "key": "dev.sim0n.iridium.math.helper.CommonMathFunctions/IilliliilIIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        }
+      ]
+    },
+    {
+      "name": "dev/sim0n/iridium/math/statistic/Regression",
+      "has_vm_payload": true,
+      "has_load_vm_clinit": true,
+      "dispatch_sites": [
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/Regression",
+          "stub_method": "leastSquares",
+          "stub_descriptor": "([D[D)Ldev/sim0n/iridium/math/statistic/regression/RegressionResult;",
+          "key": "dev.sim0n.iridium.math.statistic.Regression/IliIlllilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/Regression",
+          "stub_method": "<init>",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.iridium.math.statistic.Regression/liiiIIllIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/Regression",
+          "stub_method": "<clinit>",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.iridium.math.statistic.Regression/iIlIlllllill",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        }
+      ]
+    },
+    {
+      "name": "dev/sim0n/iridium/math/statistic/Stats",
+      "has_vm_payload": true,
+      "has_load_vm_clinit": true,
+      "dispatch_sites": [
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/Stats",
+          "stub_method": "entropy",
+          "stub_descriptor": "([D)D",
+          "key": "dev.sim0n.iridium.math.statistic.Stats/IliIlllilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/Stats",
+          "stub_method": "entropy",
+          "stub_descriptor": "(Ljava/util/Collection;)D",
+          "key": "dev.sim0n.iridium.math.statistic.Stats/liiiIIllIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/Stats",
+          "stub_method": "kurtosis",
+          "stub_descriptor": "([D)D",
+          "key": "dev.sim0n.iridium.math.statistic.Stats/iIlIlllllill",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/Stats",
+          "stub_method": "kurtosis",
+          "stub_descriptor": "(Ljava/util/Collection;)D",
+          "key": "dev.sim0n.iridium.math.statistic.Stats/IilliliilIIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/Stats",
+          "stub_method": "max",
+          "stub_descriptor": "([D)D",
+          "key": "dev.sim0n.iridium.math.statistic.Stats/lIiiIiIlilli",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/Stats",
+          "stub_method": "max",
+          "stub_descriptor": "(Ljava/util/Collection;)D",
+          "key": "dev.sim0n.iridium.math.statistic.Stats/iliIiiliiiii",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/Stats",
+          "stub_method": "mean",
+          "stub_descriptor": "([D)D",
+          "key": "dev.sim0n.iridium.math.statistic.Stats/IIIllIIliIIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/Stats",
+          "stub_method": "mean",
+          "stub_descriptor": "(Ljava/util/Collection;)D",
+          "key": "dev.sim0n.iridium.math.statistic.Stats/IlIlllIlilIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/Stats",
+          "stub_method": "midpoint",
+          "stub_descriptor": "([D)D",
+          "key": "dev.sim0n.iridium.math.statistic.Stats/IiIlliIliiIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/Stats",
+          "stub_method": "midpoint",
+          "stub_descriptor": "(Ljava/util/Collection;)D",
+          "key": "dev.sim0n.iridium.math.statistic.Stats/IIlllIlliIll",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/Stats",
+          "stub_method": "min",
+          "stub_descriptor": "([D)D",
+          "key": "dev.sim0n.iridium.math.statistic.Stats/Illlllllilll",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/Stats",
+          "stub_method": "min",
+          "stub_descriptor": "(Ljava/util/Collection;)D",
+          "key": "dev.sim0n.iridium.math.statistic.Stats/Iilllilliill",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/Stats",
+          "stub_method": "mode",
+          "stub_descriptor": "([D)D",
+          "key": "dev.sim0n.iridium.math.statistic.Stats/IIillIiliIil",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/Stats",
+          "stub_method": "mode",
+          "stub_descriptor": "(Ljava/util/Collection;)D",
+          "key": "dev.sim0n.iridium.math.statistic.Stats/Ililllililil",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/Stats",
+          "stub_method": "range",
+          "stub_descriptor": "([D)D",
+          "key": "dev.sim0n.iridium.math.statistic.Stats/Iiilliiliiil",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/Stats",
+          "stub_method": "range",
+          "stub_descriptor": "(Ljava/util/Collection;)D",
+          "key": "dev.sim0n.iridium.math.statistic.Stats/IIIilIIiiIIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/Stats",
+          "stub_method": "skewness",
+          "stub_descriptor": "([D)D",
+          "key": "dev.sim0n.iridium.math.statistic.Stats/IlIillIiilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/Stats",
+          "stub_method": "skewness",
+          "stub_descriptor": "(Ljava/util/Collection;)D",
+          "key": "dev.sim0n.iridium.math.statistic.Stats/IiIiliIiiiIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/Stats",
+          "stub_method": "stdDev",
+          "stub_descriptor": "([D)D",
+          "key": "dev.sim0n.iridium.math.statistic.Stats/IIlilIliiIli",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/Stats",
+          "stub_method": "stdDev",
+          "stub_descriptor": "(Ljava/util/Collection;)D",
+          "key": "dev.sim0n.iridium.math.statistic.Stats/Illillliilli",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/Stats",
+          "stub_method": "sum",
+          "stub_descriptor": "([D)D",
+          "key": "dev.sim0n.iridium.math.statistic.Stats/Iilililiiili",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/Stats",
+          "stub_method": "sum",
+          "stub_descriptor": "(Ljava/util/Collection;)D",
+          "key": "dev.sim0n.iridium.math.statistic.Stats/IIiilIiiiIii",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/Stats",
+          "stub_method": "variance",
+          "stub_descriptor": "([D)D",
+          "key": "dev.sim0n.iridium.math.statistic.Stats/Iliilliiilii",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/Stats",
+          "stub_method": "variance",
+          "stub_descriptor": "(Ljava/util/Collection;)D",
+          "key": "dev.sim0n.iridium.math.statistic.Stats/Iiiiliiiiiii",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/Stats",
+          "stub_method": "<init>",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.iridium.math.statistic.Stats/IIIIllIIIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/Stats",
+          "stub_method": "<clinit>",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.iridium.math.statistic.Stats/iIIIlIlIIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        }
+      ]
+    },
+    {
+      "name": "dev/sim0n/iridium/math/statistic/function/AbstractStatisticFunction",
+      "has_vm_payload": true,
+      "has_load_vm_clinit": true,
+      "dispatch_sites": [
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/function/AbstractStatisticFunction",
+          "stub_method": "<init>",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.iridium.math.statistic.function.AbstractStatisticFunction/IliIlllilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/function/AbstractStatisticFunction",
+          "stub_method": "correctBias",
+          "stub_descriptor": "()Ldev/sim0n/iridium/math/statistic/function/AbstractStatisticFunction;",
+          "key": "dev.sim0n.iridium.math.statistic.function.AbstractStatisticFunction/liiiIIllIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/function/AbstractStatisticFunction",
+          "stub_method": "isBiasCorrection",
+          "stub_descriptor": "()Z",
+          "key": "dev.sim0n.iridium.math.statistic.function.AbstractStatisticFunction/iIlIlllllill",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        }
+      ]
+    },
+    {
+      "name": "dev/sim0n/iridium/math/statistic/function/BiStatisticFunction",
+      "has_vm_payload": false,
+      "has_load_vm_clinit": false,
+      "dispatch_sites": []
+    },
+    {
+      "name": "dev/sim0n/iridium/math/statistic/function/StatisticFunction",
+      "has_vm_payload": true,
+      "has_load_vm_clinit": true,
+      "dispatch_sites": [
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/function/StatisticFunction",
+          "stub_method": "evaluate",
+          "stub_descriptor": "(Ljava/util/Collection;)D",
+          "key": "dev.sim0n.iridium.math.statistic.function.StatisticFunction/IliIlllilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/function/StatisticFunction",
+          "stub_method": "evaluate",
+          "stub_descriptor": "([DD)D",
+          "key": "dev.sim0n.iridium.math.statistic.function.StatisticFunction/liiiIIllIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/function/StatisticFunction",
+          "stub_method": "test",
+          "stub_descriptor": "([DD)Z",
+          "key": "dev.sim0n.iridium.math.statistic.function.StatisticFunction/iIlIlllllill",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/function/StatisticFunction",
+          "stub_method": "test",
+          "stub_descriptor": "(Ljava/util/List;D)Z",
+          "key": "dev.sim0n.iridium.math.statistic.function.StatisticFunction/IilliliilIIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        }
+      ]
+    },
+    {
+      "name": "dev/sim0n/iridium/math/statistic/function/impl/Entropy",
+      "has_vm_payload": true,
+      "has_load_vm_clinit": true,
+      "dispatch_sites": [
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/function/impl/Entropy",
+          "stub_method": "<init>",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.iridium.math.statistic.function.impl.Entropy/IliIlllilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/function/impl/Entropy",
+          "stub_method": "evaluate",
+          "stub_descriptor": "([D)D",
+          "key": "dev.sim0n.iridium.math.statistic.function.impl.Entropy/liiiIIllIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/function/impl/Entropy",
+          "stub_method": "lambda$evaluate$2",
+          "stub_descriptor": "(D)D",
+          "key": "dev.sim0n.iridium.math.statistic.function.impl.Entropy/iIlIlllllill",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/function/impl/Entropy",
+          "stub_method": "lambda$evaluate$1",
+          "stub_descriptor": "(DLjava/lang/Integer;)D",
+          "key": "dev.sim0n.iridium.math.statistic.function.impl.Entropy/IilliliilIIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/function/impl/Entropy",
+          "stub_method": "lambda$evaluate$0",
+          "stub_descriptor": "(Ljava/lang/Double;)Ljava/lang/Integer;",
+          "key": "dev.sim0n.iridium.math.statistic.function.impl.Entropy/lIiiIiIlilli",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/function/impl/Entropy",
+          "stub_method": "<clinit>",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.iridium.math.statistic.function.impl.Entropy/iliIiiliiiii",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        }
+      ]
+    },
+    {
+      "name": "dev/sim0n/iridium/math/statistic/function/impl/Kurtosis",
+      "has_vm_payload": true,
+      "has_load_vm_clinit": true,
+      "dispatch_sites": [
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/function/impl/Kurtosis",
+          "stub_method": "<init>",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.iridium.math.statistic.function.impl.Kurtosis/IliIlllilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/function/impl/Kurtosis",
+          "stub_method": "evaluate",
+          "stub_descriptor": "([D)D",
+          "key": "dev.sim0n.iridium.math.statistic.function.impl.Kurtosis/liiiIIllIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/function/impl/Kurtosis",
+          "stub_method": "lambda$evaluate$0",
+          "stub_descriptor": "(DD)D",
+          "key": "dev.sim0n.iridium.math.statistic.function.impl.Kurtosis/iIlIlllllill",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        }
+      ]
+    },
+    {
+      "name": "dev/sim0n/iridium/math/statistic/function/impl/Max",
+      "has_vm_payload": true,
+      "has_load_vm_clinit": true,
+      "dispatch_sites": [
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/function/impl/Max",
+          "stub_method": "<init>",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.iridium.math.statistic.function.impl.Max/IliIlllilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/function/impl/Max",
+          "stub_method": "evaluate",
+          "stub_descriptor": "([D)D",
+          "key": "dev.sim0n.iridium.math.statistic.function.impl.Max/liiiIIllIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        }
+      ]
+    },
+    {
+      "name": "dev/sim0n/iridium/math/statistic/function/impl/Mean",
+      "has_vm_payload": true,
+      "has_load_vm_clinit": true,
+      "dispatch_sites": [
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/function/impl/Mean",
+          "stub_method": "<init>",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.iridium.math.statistic.function.impl.Mean/IliIlllilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/function/impl/Mean",
+          "stub_method": "evaluate",
+          "stub_descriptor": "([D)D",
+          "key": "dev.sim0n.iridium.math.statistic.function.impl.Mean/liiiIIllIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        }
+      ]
+    },
+    {
+      "name": "dev/sim0n/iridium/math/statistic/function/impl/Midpoint",
+      "has_vm_payload": true,
+      "has_load_vm_clinit": true,
+      "dispatch_sites": [
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/function/impl/Midpoint",
+          "stub_method": "<init>",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.iridium.math.statistic.function.impl.Midpoint/IliIlllilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/function/impl/Midpoint",
+          "stub_method": "evaluate",
+          "stub_descriptor": "([D)D",
+          "key": "dev.sim0n.iridium.math.statistic.function.impl.Midpoint/liiiIIllIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        }
+      ]
+    },
+    {
+      "name": "dev/sim0n/iridium/math/statistic/function/impl/Min",
+      "has_vm_payload": true,
+      "has_load_vm_clinit": true,
+      "dispatch_sites": [
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/function/impl/Min",
+          "stub_method": "<init>",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.iridium.math.statistic.function.impl.Min/IliIlllilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/function/impl/Min",
+          "stub_method": "evaluate",
+          "stub_descriptor": "([D)D",
+          "key": "dev.sim0n.iridium.math.statistic.function.impl.Min/liiiIIllIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        }
+      ]
+    },
+    {
+      "name": "dev/sim0n/iridium/math/statistic/function/impl/Mode",
+      "has_vm_payload": true,
+      "has_load_vm_clinit": true,
+      "dispatch_sites": [
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/function/impl/Mode",
+          "stub_method": "<init>",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.iridium.math.statistic.function.impl.Mode/IliIlllilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/function/impl/Mode",
+          "stub_method": "evaluate",
+          "stub_descriptor": "([D)D",
+          "key": "dev.sim0n.iridium.math.statistic.function.impl.Mode/liiiIIllIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/function/impl/Mode",
+          "stub_method": "lambda$evaluate$1",
+          "stub_descriptor": "(I[DI)D",
+          "key": "dev.sim0n.iridium.math.statistic.function.impl.Mode/iIlIlllllill",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/function/impl/Mode",
+          "stub_method": "lambda$evaluate$0",
+          "stub_descriptor": "([DII)Z",
+          "key": "dev.sim0n.iridium.math.statistic.function.impl.Mode/IilliliilIIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        }
+      ]
+    },
+    {
+      "name": "dev/sim0n/iridium/math/statistic/function/impl/Range",
+      "has_vm_payload": true,
+      "has_load_vm_clinit": true,
+      "dispatch_sites": [
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/function/impl/Range",
+          "stub_method": "<init>",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.iridium.math.statistic.function.impl.Range/IliIlllilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/function/impl/Range",
+          "stub_method": "evaluate",
+          "stub_descriptor": "([D)D",
+          "key": "dev.sim0n.iridium.math.statistic.function.impl.Range/liiiIIllIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        }
+      ]
+    },
+    {
+      "name": "dev/sim0n/iridium/math/statistic/function/impl/Skewness",
+      "has_vm_payload": true,
+      "has_load_vm_clinit": true,
+      "dispatch_sites": [
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/function/impl/Skewness",
+          "stub_method": "<init>",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.iridium.math.statistic.function.impl.Skewness/IliIlllilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/function/impl/Skewness",
+          "stub_method": "evaluate",
+          "stub_descriptor": "([D)D",
+          "key": "dev.sim0n.iridium.math.statistic.function.impl.Skewness/liiiIIllIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/function/impl/Skewness",
+          "stub_method": "lambda$evaluate$0",
+          "stub_descriptor": "(DD)D",
+          "key": "dev.sim0n.iridium.math.statistic.function.impl.Skewness/iIlIlllllill",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        }
+      ]
+    },
+    {
+      "name": "dev/sim0n/iridium/math/statistic/function/impl/StandardDeviation",
+      "has_vm_payload": true,
+      "has_load_vm_clinit": true,
+      "dispatch_sites": [
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/function/impl/StandardDeviation",
+          "stub_method": "<init>",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.iridium.math.statistic.function.impl.StandardDeviation/IliIlllilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/function/impl/StandardDeviation",
+          "stub_method": "evaluate",
+          "stub_descriptor": "([D)D",
+          "key": "dev.sim0n.iridium.math.statistic.function.impl.StandardDeviation/liiiIIllIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        }
+      ]
+    },
+    {
+      "name": "dev/sim0n/iridium/math/statistic/function/impl/Sum",
+      "has_vm_payload": true,
+      "has_load_vm_clinit": true,
+      "dispatch_sites": [
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/function/impl/Sum",
+          "stub_method": "<init>",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.iridium.math.statistic.function.impl.Sum/IliIlllilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/function/impl/Sum",
+          "stub_method": "evaluate",
+          "stub_descriptor": "([D)D",
+          "key": "dev.sim0n.iridium.math.statistic.function.impl.Sum/liiiIIllIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        }
+      ]
+    },
+    {
+      "name": "dev/sim0n/iridium/math/statistic/function/impl/Variance",
+      "has_vm_payload": true,
+      "has_load_vm_clinit": true,
+      "dispatch_sites": [
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/function/impl/Variance",
+          "stub_method": "<init>",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.iridium.math.statistic.function.impl.Variance/IliIlllilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/function/impl/Variance",
+          "stub_method": "evaluate",
+          "stub_descriptor": "([D)D",
+          "key": "dev.sim0n.iridium.math.statistic.function.impl.Variance/liiiIIllIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/function/impl/Variance",
+          "stub_method": "evaluate",
+          "stub_descriptor": "([DD)D",
+          "key": "dev.sim0n.iridium.math.statistic.function.impl.Variance/iIlIlllllill",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/function/impl/Variance",
+          "stub_method": "lambda$new$1",
+          "stub_descriptor": "([DLjava/util/Optional;)D",
+          "key": "dev.sim0n.iridium.math.statistic.function.impl.Variance/IilliliilIIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/function/impl/Variance",
+          "stub_method": "lambda$new$0",
+          "stub_descriptor": "(DD)D",
+          "key": "dev.sim0n.iridium.math.statistic.function.impl.Variance/lIiiIiIlilli",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        }
+      ]
+    },
+    {
+      "name": "dev/sim0n/iridium/math/statistic/regression/RegressionResult",
+      "has_vm_payload": true,
+      "has_load_vm_clinit": true,
+      "dispatch_sites": [
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/regression/RegressionResult",
+          "stub_method": "slope",
+          "stub_descriptor": "()D",
+          "key": "dev.sim0n.iridium.math.statistic.regression.RegressionResult/IliIlllilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/regression/RegressionResult",
+          "stub_method": "intercept",
+          "stub_descriptor": "()D",
+          "key": "dev.sim0n.iridium.math.statistic.regression.RegressionResult/liiiIIllIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/regression/RegressionResult",
+          "stub_method": "determination",
+          "stub_descriptor": "()D",
+          "key": "dev.sim0n.iridium.math.statistic.regression.RegressionResult/iIlIlllllill",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/regression/RegressionResult",
+          "stub_method": "<init>",
+          "stub_descriptor": "(DDD)V",
+          "key": "dev.sim0n.iridium.math.statistic.regression.RegressionResult/IilliliilIIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        }
+      ]
+    },
+    {
+      "name": "dev/sim0n/iridium/math/statistic/regression/linear/AbstractLinearRegression",
+      "has_vm_payload": true,
+      "has_load_vm_clinit": true,
+      "dispatch_sites": [
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/regression/linear/AbstractLinearRegression",
+          "stub_method": "<init>",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.iridium.math.statistic.regression.linear.AbstractLinearRegression/IliIlllilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        }
+      ]
+    },
+    {
+      "name": "dev/sim0n/iridium/math/statistic/regression/linear/LinearRegression",
+      "has_vm_payload": false,
+      "has_load_vm_clinit": false,
+      "dispatch_sites": []
+    },
+    {
+      "name": "dev/sim0n/iridium/math/statistic/regression/linear/impl/LeastSquares",
+      "has_vm_payload": true,
+      "has_load_vm_clinit": true,
+      "dispatch_sites": [
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/regression/linear/impl/LeastSquares",
+          "stub_method": "<init>",
+          "stub_descriptor": "()V",
+          "key": "dev.sim0n.iridium.math.statistic.regression.linear.impl.LeastSquares/IliIlllilIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/regression/linear/impl/LeastSquares",
+          "stub_method": "evaluate",
+          "stub_descriptor": "([D[D)Ldev/sim0n/iridium/math/statistic/regression/RegressionResult;",
+          "key": "dev.sim0n.iridium.math.statistic.regression.linear.impl.LeastSquares/liiiIIllIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/regression/linear/impl/LeastSquares",
+          "stub_method": "lambda$evaluate$4",
+          "stub_descriptor": "(DD)D",
+          "key": "dev.sim0n.iridium.math.statistic.regression.linear.impl.LeastSquares/iIlIlllllill",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/regression/linear/impl/LeastSquares",
+          "stub_method": "lambda$evaluate$3",
+          "stub_descriptor": "(D[DDI)D",
+          "key": "dev.sim0n.iridium.math.statistic.regression.linear.impl.LeastSquares/IilliliilIIi",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/regression/linear/impl/LeastSquares",
+          "stub_method": "lambda$evaluate$2",
+          "stub_descriptor": "([DD[DDI)D",
+          "key": "dev.sim0n.iridium.math.statistic.regression.linear.impl.LeastSquares/lIiiIiIlilli",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/regression/linear/impl/LeastSquares",
+          "stub_method": "lambda$new$1",
+          "stub_descriptor": "([DLjava/lang/Double;)D",
+          "key": "dev.sim0n.iridium.math.statistic.regression.linear.impl.LeastSquares/iliIiiliiiii",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "owner": "dev/sim0n/iridium/math/statistic/regression/linear/impl/LeastSquares",
+          "stub_method": "lambda$new$0",
+          "stub_descriptor": "(Ljava/lang/Double;D)D",
+          "key": "dev.sim0n.iridium.math.statistic.regression.linear.impl.LeastSquares/IIIllIIliIIl",
+          "dispatch_descriptor": "(Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        }
+      ]
+    }
+  ]
+}

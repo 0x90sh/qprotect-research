@@ -1,0 +1,13 @@
+[project]
+name = "qprotect-research"
+version = "0.1.0"
+description = "Static research tooling for the qProtect 2.0.0 virtualizer"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.black]
+line-length = 120
+target-version = ["py311"]
